@@ -26,6 +26,8 @@ Fixes:
 * Fixed context menus being layered incorrectly.
 * Fixed drinking potion animation sometimes being janky.
 
+---
+
 ### [Version 0.0.4](https://github.com/ChrisNZL/Tallowmere2/milestone/3) – 30 September, 2018
 
 Gameplay changes:
