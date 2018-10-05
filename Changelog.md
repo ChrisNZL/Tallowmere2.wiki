@@ -1,3 +1,31 @@
+### [Version 0.0.5](https://github.com/ChrisNZL/Tallowmere2/milestone/4) – 5 October, 2018
+
+Gameplay:
+* Waypoints now work. Use waypoints throughout the dungeon to return to Tallowmere's Keep.
+* Lady Tallowmere now heals you if you're injured.
+* Enemies no longer spot you immediately if they are facing away from you. Additionally, if an enemy does spot you, nearby enemies will be alerted.
+* Increased creature base movement speed from `4f` to `4.12f`.
+* Flash of Light: Reduced radius from `10` to `5`.
+* Flail: Removed movement speed reduction.
+* Lifesteal now only has a 10% chance to restore health on hit.
+
+Management:
+* Reduced poison screen effect particle emission rate from `700` to `400`.
+* Added options to reset audio and video options to their defaults.
+* Added different anti-aliasing defaults depending on platform.
+* Savefiles are now versioned internally.
+* Limited default starting resolution to `1080p` or `720p` depending on platform.
+* Added dev command: Reset Skills.
+
+Fixes:
+* Fixed certain enemies being more likely to spawn than others.
+* Fixed buffs and debuffs sometimes not showing their status labels.
+* Fixed buffs and debuffs from sometimes stacking over and over.
+* Fixed the healthbar's yellow damage portion extending too far.
+* Fixed keys and coins being able to spawn outside of the room.
+* Fixed context menus being layered incorrectly.
+* Fixed drinking potion animation sometimes being janky.
+
 ### [Version 0.0.4](https://github.com/ChrisNZL/Tallowmere2/milestone/3) – 30 September, 2018
 
 Gameplay changes:
