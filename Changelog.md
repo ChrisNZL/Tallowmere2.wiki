@@ -1,3 +1,18 @@
+### [Version 0.0.6](https://github.com/ChrisNZL/Tallowmere2/milestone/5) – 23 October, 2018
+
+- Enemies now grow stronger two rooms after you do.
+- Demon Statues have been reworked to now let you choose between +Attack Power, +Health, or +Gold. Different rewards will come later. Skill point rewards are MIA for now.
+- The Wandering Merchant has been added to the home room. You can buy things, but can't sell nor buyback yet. Stock is refreshed based on how many rooms you've reached for your current run. Expect changes in the future.
+- Removed the pre-game setup screen. In the future, you'll be able to choose your character body and class from within the home room.
+- Item Tiers have been added, dropping in Room 50 and higher.
+- Shields can now be found in chests.
+- Shields now have better/worse indictors. Indicators will be added to Weapons in the future.
+- Runes are not appearing in chests for this version, but will return again soon.
+- Camera is zoomed in more closely now.
+- Improved Lady Tallowmere's dialogue.
+
+---
+
 ### [Version 0.0.5](https://github.com/ChrisNZL/Tallowmere2/milestone/4) – 5 October, 2018
 
 Gameplay:
