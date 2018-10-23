@@ -1,5 +1,6 @@
 ### [Version 0.0.6](https://github.com/ChrisNZL/Tallowmere2/milestone/5) – 23 October, 2018
 
+- Added iOS and Android to the build pipeline.
 - Enemies now grow stronger two rooms after you do.
 - Demon Statues have been reworked to now let you choose between +Attack Power, +Health, or +Gold. Different rewards will come later. Skill point rewards are MIA for now.
 - The Wandering Merchant has been added to the home room. You can buy things, but can't sell nor buyback yet. Stock is refreshed based on how many rooms you've reached for your current run. Expect changes in the future.
