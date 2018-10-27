@@ -1,3 +1,13 @@
+### [Version 0.0.7](https://github.com/ChrisNZL/Tallowmere2/milestone/6) – 28 October, 2018
+
+- Added a Buyback category to the Merchant.
+- When buying items, added a Compare button to view a glimpse of your most powerful weapon or shield.
+- Added a gold counter to the bottom of UI when shopping with the Merchant.
+- Improved better/worse comparisons.
+- Fixed UI elements not positioning properly if UI scale was greater than 100%.
+
+---
+
 ### [Version 0.0.6](https://github.com/ChrisNZL/Tallowmere2/milestone/5) – 23 October, 2018
 
 - Added iOS and Android to the build pipeline.
