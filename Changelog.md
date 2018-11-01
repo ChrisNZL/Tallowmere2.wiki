@@ -1,3 +1,16 @@
+### [Version 0.0.8](https://github.com/ChrisNZL/Tallowmere2/milestone/7) – 1 November, 2018
+
+- Added weapon: Boomerang.
+- Added enemy: Outlander. Outlanders throw Boomerangs.
+- Added enemy: Bloat. Bloats explode.
+- Improved Stun Bomb hit detection.
+- Elite Conductors now attack a maximum of 3 times per burst.
+- Increased chance of weapons spawning in chests.
+- Chests now use slightly higher item rolling.
+- Merchants now stock slightly more generous loot.
+
+---
+
 ### [Version 0.0.7](https://github.com/ChrisNZL/Tallowmere2/milestone/6) – 28 October, 2018
 
 - Added a Buyback category to the Merchant.
