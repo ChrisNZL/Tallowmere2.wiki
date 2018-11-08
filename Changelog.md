@@ -4,10 +4,10 @@
 - Added trap type: Elemental Spinners.
 - Added Arcane Bow and Poison Bow variations.
 - Added Arcane Archers and Poison Archers.
-- Added tells to most enemies; eyes now glow white and red before and during attack sequences.
 
 **Gameplay changes:**
 - Saved games are now deleted upon death.
+- Enemy eyes now glow white and red before and during attack sequences. (not implemented for all enemies yet)
 - The Katana is more zig-zaggy again, and now shows indicators on enemies it might choose to teleport to.
 - Grenades now have a glow around them.
 - Bloats no longer stand still when performing their explosion sequence.
