@@ -1,3 +1,37 @@
+### [Version 0.0.9](https://github.com/ChrisNZL/Tallowmere2/milestone/8) – 8 November, 2018
+
+**New:**
+- Added trap type: Elemental Spinners.
+- Added Arcane Bow and Poison Bow variations.
+- Added Arcane Archers and Poison Archers.
+- Added tells to most enemies; eyes now glow white and red before and during attack sequences.
+
+**Gameplay changes:**
+- Saved games are now deleted upon death.
+- The Katana is more zig-zaggy again, and now shows indicators on enemies it might choose to teleport to.
+- Grenades now have a glow around them.
+- Bloats no longer stand still when performing their explosion sequence.
+- Bloat giblets no longer stun the player.
+- Reduced flinch duration from 0.2 seconds to 0.15 seconds.
+- Improved hunter mark indicator visibility.
+- When using a dev command, the game now enters a "cheat mode", in which game-saving and high scores submissions will be disabled.
+
+**Fixes:**
+- Fixed Lightning Orb not showing a ranged indicator.
+- Fixed traps not growing stronger.
+- Fixed melee enemies standing idle too much.
+- Fixed not being able to walk backwards if shield was raised against a wall.
+- Fixed quick weapon switching not working after looting certain weapons.
+- Fixed Scythe letting creatures slide backwards.
+- Fixed chests not showing the right element representation on certain weapons.
+
+**Housekeeping:**
+- Added option to delete all saved games.
+- Improved saved game file sizes.
+- Internal: Updated LiteNetLib to v0.7.7.2.
+
+---
+
 ### [Version 0.0.8](https://github.com/ChrisNZL/Tallowmere2/milestone/7) – 1 November, 2018
 
 - Added weapon: Boomerang.
