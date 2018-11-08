@@ -23,6 +23,7 @@
 - Fixed not being able to walk backwards if shield was raised against a wall.
 - Fixed quick weapon switching not working after looting certain weapons.
 - Fixed Scythe letting creatures slide backwards.
+- Fixed Bloat heads not pulsing.
 - Fixed chests not showing the right element representation on certain weapons.
 
 **Housekeeping:**
