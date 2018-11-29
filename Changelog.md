@@ -36,6 +36,7 @@ Room Modifiers:
 
 General changes:
 - The home room merchant now refreshes his stock when you reach a new room.
+- Lightning Orb now has a .25 second cooldown instead of .05 seconds.
 - Quick Restart now starts you in Room 1 rather than the home room.
 - Slightly reduced the amount of gold enemies drop.
 - Added mini warning messages.
