@@ -1,3 +1,48 @@
+### [Version 0.0.10](https://github.com/ChrisNZL/Tallowmere2/milestone/2) – 29 November, 2018
+
+**Online co-op is now available.**
+
+For online co-op for this release, there needs to be one or more Tallowmere 2 Relay Servers online in the world somewhere. When a Relay Server boots up, it keeps in touch with Tallowmere 2's web server, which tracks which relay servers and games are online.
+
+To create a game, you select which Relay Server to use, and your game is created.
+To join a game, you request a list of all games, and then you choose which game to join, which connects you to the game's Relay Server.
+
+When creating a game, you can optionally require a password.
+
+Captains:
+- The player that creates the game is deemed the "captain", represented by a crown over their player icon.
+- The captain's computer controls the enemy AI.
+- The captain is the only player that can initiate using a waypoint.
+
+Further notes:
+- When a player joins, a mini HUD will appear for them, representing the player's name and health.
+- Current game design requires at least 2 players to be in a game before you can leave the home room.
+- Once you journey past the home room, no new players can join until the run ends and resets back to the home room.
+- Treasure chests are reserved for certain players.
+- Merchant loot is seen as the same for all players.
+- Individual "buyback" is not present in online co-op - an item you sell to the merchant will appear in the merchant's inventory for anyone to purchase.
+- Friendly fire is enabled for now.
+- If a party member falls, you can revive them.
+- If all party members die, the run comes to an end.
+
+Disconnecting:
+- If you disconnect from the server before anyone else has joined, the game is destroyed.
+- If someone disconnects from a game that was in progress, they can rejoin the game.
+- If a player disconnects (and the party has entered Room 1 or further), the player will be "offline" but their creature will persist. It is expected that the player can reconnect to the game and resume as they were. But in the event that they don't come back... going to have to wait for kicking in a future update.
+
+Known issues:
+- When launching Tallowmere 2, the game might ask you to reconnect to a previous game a bit too much.
+- Kicking players is not implemented yet.
+- Item trading is not implemented yet.
+- Manually assigning someone as a new captain is not implemented yet.
+- Player creatures collide with each other - they should possibly not collide (something to look into for a future version).
+- Demon Statue level-up rewards are not properly synced, so there may be some health and damage issues for now (eg you might die too quickly or feel like you're not dealing enough damage).
+- Character and class selection is absent from this version for now.
+- LAN or private network play is not supported for this release at this time.
+- Disconnection messages need to be localised into sentences.
+
+---
+
 ### [Version 0.0.9](https://github.com/ChrisNZL/Tallowmere2/milestone/8) – 8 November, 2018
 
 **New:**
