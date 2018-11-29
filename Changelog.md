@@ -1,6 +1,6 @@
-### [Version 0.0.10](https://github.com/ChrisNZL/Tallowmere2/milestone/2) – 29 November, 2018
+## [Version 0.0.10](https://github.com/ChrisNZL/Tallowmere2/milestone/2) – 29 November, 2018
 
-**Online co-op is now available.**
+### Online Co-op and Room Modifiers are now available.
 
 For online co-op for this release, there needs to be one or more Tallowmere 2 Relay Servers online in the world somewhere. When a Relay Server boots up, it keeps in touch with Tallowmere 2's web server, which tracks which relay servers and games are online.
 
@@ -14,7 +14,7 @@ Captains:
 - The captain's computer controls the enemy AI.
 - The captain is the only player that can initiate using a waypoint.
 
-Further notes:
+Further online notes:
 - When a player joins, a mini HUD will appear for them, representing the player's name and health.
 - Current game design requires at least 2 players to be in a game before you can leave the home room.
 - Once you journey past the home room, no new players can join until the run ends and resets back to the home room.
@@ -30,6 +30,27 @@ Disconnecting:
 - If someone disconnects from a game that was in progress, they can rejoin the game.
 - If a player disconnects (and the party has entered Room 1 or further), the player will be "offline" but their creature will persist. It is expected that the player can reconnect to the game and resume as they were. But in the event that they don't come back... going to have to wait for kicking in a future update.
 
+Room Modifiers:
+- 39 Room Modifiers have been added.
+- When the dungeon grows stronger, one or more Room Modifiers can be selected for subsequent rooms, affecting how (or what) creatures, traps, projectiles, and/or loot is rolled or how they perform.
+
+General changes:
+- The home room merchant now refreshes his stock when you reach a new room.
+- Quick Restart now starts you in Room 1 rather than the home room.
+- Slightly reduced the amount of gold enemies drop.
+- Added mini warning messages.
+- Added options to display framerate, battery level, and ping.
+- Improved the Alert Box.
+
+Fixes:
+- Fixed an issue where modifiers on shields were not being tracked properly.
+- Fixed some NPC sprite ordering issues.
+- Fixed issues regarding holding a key and using the Flail.
+- Fixed an issue where a run's high score could be calculated incorrectly.
+- Fixed an issue where your chosen screen resolution was not being remembered between game launches.
+- Fixed an internal issue where enemy items were not being removed from the world database when the enemy died.
+- Fixed an internal performance issue where creature alterants were being rebuilt too often.
+
 Known issues:
 - When launching Tallowmere 2, the game might ask you to reconnect to a previous game a bit too much.
 - Kicking players is not implemented yet.
@@ -39,11 +60,11 @@ Known issues:
 - Demon Statue level-up rewards are not properly synced, so there may be some health and damage issues for now (eg you might die too quickly or feel like you're not dealing enough damage).
 - Character and class selection is absent from this version for now.
 - LAN or private network play is not supported for this release at this time.
-- Disconnection messages need to be localised into sentences.
+- Disconnection messages are not yet localised into sentences.
 
 ---
 
-### [Version 0.0.9](https://github.com/ChrisNZL/Tallowmere2/milestone/8) – 8 November, 2018
+## [Version 0.0.9](https://github.com/ChrisNZL/Tallowmere2/milestone/8) – 8 November, 2018
 
 **New:**
 - Added trap type: Elemental Spinners.
@@ -78,7 +99,7 @@ Known issues:
 
 ---
 
-### [Version 0.0.8](https://github.com/ChrisNZL/Tallowmere2/milestone/7) – 1 November, 2018
+## [Version 0.0.8](https://github.com/ChrisNZL/Tallowmere2/milestone/7) – 1 November, 2018
 
 - Added weapon: Boomerang.
 - Added enemy: Outlander. Outlanders throw Boomerangs.
@@ -91,7 +112,7 @@ Known issues:
 
 ---
 
-### [Version 0.0.7](https://github.com/ChrisNZL/Tallowmere2/milestone/6) – 28 October, 2018
+## [Version 0.0.7](https://github.com/ChrisNZL/Tallowmere2/milestone/6) – 28 October, 2018
 
 - Added a Buyback category to the Merchant.
 - When buying items, added a Compare button to view a glimpse of your most powerful weapon or shield.
@@ -101,7 +122,7 @@ Known issues:
 
 ---
 
-### [Version 0.0.6](https://github.com/ChrisNZL/Tallowmere2/milestone/5) – 23 October, 2018
+## [Version 0.0.6](https://github.com/ChrisNZL/Tallowmere2/milestone/5) – 23 October, 2018
 
 - Added iOS and Android to the build pipeline.
 - Enemies now grow stronger two rooms after you do.
@@ -117,7 +138,7 @@ Known issues:
 
 ---
 
-### [Version 0.0.5](https://github.com/ChrisNZL/Tallowmere2/milestone/4) – 5 October, 2018
+## [Version 0.0.5](https://github.com/ChrisNZL/Tallowmere2/milestone/4) – 5 October, 2018
 
 Gameplay:
 * Waypoints now work. Use waypoints throughout the dungeon to return to Tallowmere's Keep.
@@ -147,7 +168,7 @@ Fixes:
 
 ---
 
-### [Version 0.0.4](https://github.com/ChrisNZL/Tallowmere2/milestone/3) – 30 September, 2018
+## [Version 0.0.4](https://github.com/ChrisNZL/Tallowmere2/milestone/3) – 30 September, 2018
 
 Gameplay changes:
 * Holding a key now prevents horizontal line-of-sight traps from spotting you.
@@ -175,7 +196,7 @@ Fixes and improvements:
 
 ---
 
-### [Version 0.0.3](https://github.com/ChrisNZL/Tallowmere2/milestone/1) – 26 September, 2018
+## [Version 0.0.3](https://github.com/ChrisNZL/Tallowmere2/milestone/1) – 26 September, 2018
 
 * Fixed Stun Bombs being able to be thrown if player didn't have line of sight to an enemy.
 * Added checks to ensure creatures, keys, and coins don't get stuck between blocks.
@@ -184,7 +205,7 @@ Fixes and improvements:
 
 ---
 
-### Version 0.0.2 – 23 September, 2018
+## Version 0.0.2 – 23 September, 2018
 
 * The game now saves automatically when you enter a room.
 * Fixed empty menu categories throwing errors.
