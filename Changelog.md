@@ -9,6 +9,8 @@ Co-op:
 - Fixed an issue where a fallen player's shield would remain raised.
 - Fixed not being able to send chat messages during the game over sequence.
 - Fixed an issue where damage info would sometimes not be sent to the server.
+- Fixed a soft-lock that could occur if a client failed to connect to a relay server.
+- Fixed certain UI panels not resetting when restarting a new game.
 
 General:
 - Added confirmation prompts before deleting savefiles and high scores.
