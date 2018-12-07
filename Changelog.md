@@ -1,3 +1,29 @@
+## [Version 0.0.11](https://github.com/ChrisNZL/Tallowmere2/milestone/9) – 7 December, 2018
+
+Key debugging:
+- To help track down missing key issues, a "Show Key Info" debug option has been added under Main Menu > Options > Advanced. If a room does not seem to have a key, please enable this debug option, and send any log files and savefiles to chris@tallowmere.com.
+
+Co-op:
+- When creating an online game, game clients now only request relay servers that match the client's version number.
+- Big red messages now say who has fallen.
+- Fixed an issue where a fallen player's shield would remain raised.
+- Fixed not being able to send chat messages during the game over sequence.
+- Fixed an issue where damage info would sometimes not be sent to the server.
+
+General:
+- Added confirmation prompts before deleting savefiles and high scores.
+- Fixed an issue where two keys could spawn with the Double Trouble room modifier.
+- Fixed an issue with certain room modifiers where only one element type was being chosen for enemies.
+- Fixed an issue with the Ghoul creature body.
+- Fixed an issue with the Flail Knight creature body.
+- Fixed an issue where multiple "weapon party" room modifiers could be rolled together in the same room.
+
+Internal:
+- Removed the SQLite plugin.
+- Updated engine to Unity 2017.4.16f1.
+
+---
+
 ## [Version 0.0.10](https://github.com/ChrisNZL/Tallowmere2/milestone/2) – 29 November, 2018
 
 ### Online Co-op and Room Modifiers are now available.
