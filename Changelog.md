@@ -1,4 +1,4 @@
-## [Version 0.0.11](https://github.com/ChrisNZL/Tallowmere2/milestone/9) – 7 December, 2018
+## [Version 0.0.11](https://github.com/ChrisNZL/Tallowmere2/milestone/9) – 8 December, 2018
 
 Key debugging:
 - To help track down missing key issues, a "Show Key Info" debug option has been added under Main Menu > Options > Advanced. If a room does not seem to have a key, please enable this debug option, and send any log files and savefiles to chris@tallowmere.com.
