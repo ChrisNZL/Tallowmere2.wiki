@@ -3,6 +3,7 @@
 - Demon Statue rewards are now persistently seeded, and now sync properly with Online Co-op.
 - Online Co-op: The last 8 chat messages are now visible when you open the chat input box.
 - Online Co-op: Improved position syncing of fallen players.
+- Online Co-op: Improved soul-collection handling.
 - Online Co-op: Fixed creature revivals failing if the fallen player was offline.
 - Online Co-op: Fixed Katana attacks not syncing properly.
 - Co-op: Fixed big red text messages displaying incorrect messages.
