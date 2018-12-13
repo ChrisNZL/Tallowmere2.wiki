@@ -6,6 +6,7 @@
 - Online Co-op: Fixed creature revivals failing if the fallen player was offline.
 - Online Co-op: Fixed Katana attacks not syncing properly.
 - Co-op: Fixed big red text messages displaying incorrect messages.
+- Disabled weapon-on-equip speech tracks for now.
 - Disabled Unity's "Graphics Jobs (Experimental)" option to try and rule out issue #184 (Online Co-op: Client Crashes).
 - Fixed Elemental Staff projectiles not hitting friendly creatures.
 - Fixed an error that could occur if a player disconnected.
