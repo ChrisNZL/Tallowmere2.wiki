@@ -1,3 +1,19 @@
+## [Version 0.0.12](https://github.com/ChrisNZL/Tallowmere2/milestone/10) – 13 December, 2018
+
+- Demon Statue rewards are now persistently seeded, and now sync properly with Online Co-op.
+- Online Co-op: The last 8 chat messages are now visible when you open the chat input box.
+- Online Co-op: Improved position syncing of fallen players.
+- Online Co-op: Fixed creature revivals failing if the fallen player was offline.
+- Online Co-op: Fixed Katana attacks not syncing properly.
+- Co-op: Fixed big red text messages displaying incorrect messages.
+- Disabled Unity's "Graphics Jobs (Experimental)" option to try and rule out issue #184 (Online Co-op: Client Crashes).
+- Fixed Elemental Staff projectiles not hitting friendly creatures.
+- Fixed an error that could occur if a player disconnected.
+- Fixed an issue where subsequent critical error alerts were not being shown correctly.
+- Improved performance with weapons used by enemy creatures.
+
+---
+
 ## [Version 0.0.11](https://github.com/ChrisNZL/Tallowmere2/milestone/9) – 8 December, 2018
 
 Key debugging:
