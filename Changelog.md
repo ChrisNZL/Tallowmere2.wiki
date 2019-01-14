@@ -1,3 +1,40 @@
+## [Version 0.0.13](https://github.com/ChrisNZL/Tallowmere2/milestone/11) – 15 January, 2019
+
+New:
+- Added enemies: Zaeries and Golden Zaeries. 
+  - Golden Zaeries spawn in Room 10 and further, and drop Skull Tokens which might be implemented later to unlock things.
+- Added a rough pass of a Hydra Lair room skin and boss placeholder.
+- Added buttons to the title screen.
+- Added a mini pause menu.
+- Added tabs to menus and inventory.
+- Added a rough pass of a Weapon Rack to the home room.
+
+Fixes & Improvements:
+- Updated creature skins and giblets for Leapers, Flail Knights, Warriors, Spitters, and Ghouls.
+- Improved melee AI.
+- Using the Scythe now places a hunter's mark over its target enemy.
+- Fixed Scythe not dealing damage to friendly creatures.
+- Fixed an issue where new saved games would not appear in the menus.
+- Fixed an issue where deleting saved games would not clear them from the menus.
+- Fixed Lightning Orbs granting its wielder damage immunity during casting.
+- Fixed Pinwheel traps not dealing appropriate damage numbers.
+- Fixed an issue where giblets and blood splats were not persisting between saves.
+- Fixed title screen looking too grainy.
+- Hopefully fixed an issue where a creature's Boomerang would sometimes disappear.
+- Decreased the stutter issue that would happen during game-saving.
+- Online Co-op: Improved player-revival syncing.
+- Linux: Fixed an issue where controllers could cause a crash.
+
+Relay Server:
+- Added a command-line argument `-ServerConfigIniPath` to specify where to read its config INI file.
+
+Internal:
+- Updated engine to Unity 2018.3.0f2.
+- Builds now use compression, resulting in smaller harddrive footprint.
+- Improved sprites to use Unity's SpriteAtlases more.
+
+---
+
 ## [Version 0.0.12](https://github.com/ChrisNZL/Tallowmere2/milestone/10) – 13 December, 2018
 
 - Demon Statue rewards are now persistently seeded, and now sync properly with Online Co-op.
