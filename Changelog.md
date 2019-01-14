@@ -13,7 +13,7 @@ Fixes & Improvements:
 - Updated creature skins and giblets for Leapers, Flail Knights, Warriors, Spitters, and Ghouls.
 - Improved melee AI.
 - Using the Scythe now places a hunter's mark over its target enemy.
-- Fixed Scythe not dealing damage to friendly creatures.
+- Fixed Scythe not dealing damage to allied creatures.
 - Fixed an issue where new saved games would not appear in the menus.
 - Fixed an issue where deleting saved games would not clear them from the menus.
 - Fixed Lightning Orbs granting its wielder damage immunity during casting.
