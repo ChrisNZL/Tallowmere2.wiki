@@ -26,7 +26,7 @@ Fixes & Improvements:
 - Linux: Fixed an issue where controllers could cause a crash.
 
 Relay Server:
-- Added a command-line argument `-ServerConfigIniPath` to specify where to read its config INI file.
+- Added an optional command-line argument `-ServerConfigIniPath` to specify where to read its INI config file from.
 
 Internal:
 - Updated engine to Unity 2018.3.0f2.
