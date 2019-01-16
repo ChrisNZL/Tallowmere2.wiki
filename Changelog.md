@@ -1,3 +1,9 @@
+## [Version 0.0.13a](https://github.com/ChrisNZL/Tallowmere2/milestone/12) – 16 January, 2019
+- Fixed various issues with weapons failing to interact with the Hydra properly.
+
+
+---
+
 ## [Version 0.0.13](https://github.com/ChrisNZL/Tallowmere2/milestone/11) – 15 January, 2019
 
 New:
