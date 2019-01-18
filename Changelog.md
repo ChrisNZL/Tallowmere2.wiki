@@ -1,6 +1,10 @@
+## [Version 0.0.13b](https://github.com/ChrisNZL/Tallowmere2/milestone/13) – 18 January, 2019
+- RelayServer: Added additional output logging that will persist between reboots.
+
+---
+
 ## [Version 0.0.13a](https://github.com/ChrisNZL/Tallowmere2/milestone/12) – 16 January, 2019
 - Fixed various issues with weapons failing to interact with the Hydra properly.
-
 
 ---
 
