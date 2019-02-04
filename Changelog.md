@@ -1,3 +1,43 @@
+## [Version 0.0.14](https://github.com/ChrisNZL/Tallowmere2/milestone/13) – 5 February, 2019
+
+Gameplay changes:
+- The dungeon now grows stronger every 5 rooms.
+- Potions now have different names and different healing amounts.
+- Saved games from versions before v0.0.14 are no longer compatible.
+
+UI:
+- Enhanced the initial loading screen.
+- Improved the UI for loading a saved game.
+- Added a "Refresh Games" button to the Play > Join tab.
+
+Fixes:
+- Toggling XInput now works.
+- Fixed Zaerie deaths not being juicy enough.
+- Fixed arrow projectile decals not sticking onto doors.
+- Fixed Bloats not triggering their explosive sequence fast enough.
+- Fixed PlayStation button glyphs appearing as Xbox glyphs.
+- Fixed inventory categories not being reset when using Quick Load.
+- Fixed title screen flames not fading out.
+- Fixed an error that could occur when drinking a potion while holding a key.
+- Sewers: Fixed grates and candles spawning behind objects.
+- Linux: Fixed app icon being incorrect.
+- Online Co-op: Improved Zaerie movement and position syncing.
+- Online Co-op: Fixed an issue where room sequences were not being applied properly.
+- Online Co-op: Fixed Flail retractions not syncing.
+- Online Co-op: Fixed decals and giblets persisting erroneously between runs.
+- Online Co-op: Fixed certain world items not spawning.
+
+Internal:
+- Updated engine to Unity 2018.3.2f1.
+- Switched Unity's scripting runtime version from .NET 3.5 to .NET 4.x.
+- Updated InControl to v1.7.2.
+
+Relay Server:
+- Output logs now use dated filenames for persistency.
+- Fixed a CPU hang.
+
+---
+
 ## [Version 0.0.13a](https://github.com/ChrisNZL/Tallowmere2/milestone/12) – 16 January, 2019
 - Fixed various issues with weapons failing to interact with the Hydra properly.
 
