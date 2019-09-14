@@ -45,7 +45,6 @@ SteamRemoteStorage.GetUGCDetails
 SteamRemoteStorage.UGCRead
 SteamRemoteStorage.GetCachedUGCCount
 SteamRemoteStorage.GetCachedUGCHandle
-SteamRemoteStorage.DeletePublishedFile
 
 OnRemoteStorageFileWriteAsyncComplete
 OnRemoteStorageFileReadAsyncComplete
