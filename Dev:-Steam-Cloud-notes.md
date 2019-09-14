@@ -2,7 +2,9 @@ Here be some methods and notes for managing Steam Cloud files, UGC (User Generat
 
 _Tallowmere_ used Steam's Auto-Cloud without needing to code cloud sync in-game, but with Steam Workshop support planned for _Tallowmere 2_, I figure in-game cloud savefile management should be a thing.
 
-Handy links:
+---
+
+### Links
 - Steamworks Documentation:
   - [Steam Cloud overview](https://partner.steamgames.com/doc/features/cloud)
   - [ISteamRemoteStorage API reference](https://partner.steamgames.com/doc/api/ISteamRemoteStorage)
