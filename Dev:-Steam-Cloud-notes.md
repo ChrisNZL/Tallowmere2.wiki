@@ -4,7 +4,7 @@ _Tallowmere_ used Steam's Auto-Cloud without needing to code cloud sync in-game,
 
 ---
 
-### Links
+## Links
 - Steamworks Documentation:
   - [Steam Cloud overview](https://partner.steamgames.com/doc/features/cloud)
   - [ISteamRemoteStorage API reference](https://partner.steamgames.com/doc/api/ISteamRemoteStorage)
@@ -14,24 +14,19 @@ _Tallowmere_ used Steam's Auto-Cloud without needing to code cloud sync in-game,
 
 ---
 
-### Relevant methods from SteamRemoteStorageTest.cs
+## Relevant methods from SteamRemoteStorageTest.cs
+
+### Basic file management
 
 ```csharp
 SteamRemoteStorage.FileWriteAsync
 SteamRemoteStorage.FileReadAsync
-SteamRemoteStorage.FileForget
-SteamRemoteStorage.FileDelete
-SteamRemoteStorage.FileShare
-SteamRemoteStorage.SetSyncPlatforms
-SteamRemoteStorage.FileWriteStreamOpen
-SteamRemoteStorage.FileWriteStreamWriteChunk
-SteamRemoteStorage.FileWriteStreamClose
-SteamRemoteStorage.FileWriteStreamCancel
+SteamRemoteStorage.FileForget // Deletes the file from remote storage, but leaves it on the local disk and remains accessible from the API.
+SteamRemoteStorage.FileDelete // Deletes a file from the local disk, and propagates that delete to the cloud.
 SteamRemoteStorage.FileExists
-SteamRemoteStorage.FilePersisted
+SteamRemoteStorage.FilePersisted // Returns `true` if the file exists and the file is persisted in the Steam Cloud; returns `false` if FileForget was called on it and is only available locally.
 SteamRemoteStorage.GetFileSize
 SteamRemoteStorage.GetFileTimestamp
-SteamRemoteStorage.GetSyncPlatforms
 SteamRemoteStorage.GetFileCount
 SteamRemoteStorage.GetFileNameAndSize
 SteamRemoteStorage.GetQuota
@@ -39,20 +34,39 @@ SteamRemoteStorage.IsCloudEnabledForAccount
 SteamRemoteStorage.IsCloudEnabledForApp
 SteamRemoteStorage.SetCloudEnabledForApp
 
+OnRemoteStorageFileWriteAsyncComplete
+OnRemoteStorageFileReadAsyncComplete
+```
+
+### User Generated Content
+
+```csharp
+SteamRemoteStorage.FileShare
 SteamRemoteStorage.UGCDownload
 SteamRemoteStorage.GetUGCDownloadProgress
 SteamRemoteStorage.GetUGCDetails
 SteamRemoteStorage.UGCRead
 SteamRemoteStorage.GetCachedUGCCount
 SteamRemoteStorage.GetCachedUGCHandle
+SteamRemoteStorage.FileWriteStreamOpen
+SteamRemoteStorage.FileWriteStreamWriteChunk
+SteamRemoteStorage.FileWriteStreamClose
+SteamRemoteStorage.FileWriteStreamCancel
 
-OnRemoteStorageFileWriteAsyncComplete
-OnRemoteStorageFileReadAsyncComplete
 OnRemoteStorageFileShareResult
 OnRemoteStorageDownloadUGCResult
 OnRemoteStoragePublishedFileSubscribed
 OnRemoteStoragePublishedFileUnsubscribed
+```
 
-SteamRemoteStorage.FileWrite // not recommended, is synchronous, can block I/O
-SteamRemoteStorage.FileRead // not recommended, is synchronous, can block I/O
+### Available but not needed
+
+```csharp
+// FileWrite and FileRead are not recommended, are synchronous, can block I/O
+SteamRemoteStorage.FileWrite
+SteamRemoteStorage.FileRead
+
+// SyncPlatforms are for platform-specific file syncing, not needed
+SteamRemoteStorage.SetSyncPlatforms
+SteamRemoteStorage.GetSyncPlatforms
 ```
