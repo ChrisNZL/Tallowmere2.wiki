@@ -14,7 +14,7 @@ _Tallowmere_ used Steam's Auto-Cloud without needing to code cloud sync in-game,
 
 ---
 
-### Methods from SteamRemoteStorageTest.cs
+### Relevant methods from SteamRemoteStorageTest.cs
 
 ```csharp
 SteamRemoteStorage.FileWrite
@@ -72,10 +72,8 @@ SteamRemoteStorage.SetUserPublishedFileAction
 SteamRemoteStorage.EnumeratePublishedFilesByUserAction
 SteamRemoteStorage.EnumeratePublishedWorkshopFiles
 
-OnRemoteStorageAppSyncedClient
-OnRemoteStorageAppSyncedServer
-OnRemoteStorageAppSyncProgress
-OnRemoteStorageAppSyncStatusCheck
+OnRemoteStorageFileWriteAsyncComplete
+OnRemoteStorageFileReadAsyncComplete
 OnRemoteStorageFileShareResult
 OnRemoteStoragePublishFileResult
 OnRemoteStorageDeletePublishedFileResult
@@ -98,6 +96,4 @@ OnRemoteStorageSetUserPublishedFileActionResult
 OnRemoteStorageEnumeratePublishedFilesByUserActionResult
 OnRemoteStoragePublishFileProgress
 OnRemoteStoragePublishedFileUpdated
-OnRemoteStorageFileWriteAsyncComplete
-OnRemoteStorageFileReadAsyncComplete
 ```
