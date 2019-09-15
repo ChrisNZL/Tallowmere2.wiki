@@ -1,16 +1,16 @@
 Here be some methods and notes for managing Steam Cloud files, UGC (User Generated Content), and Steam Workshop subscribing/unsubscribing.
 
-_Tallowmere_ used Steam's Auto-Cloud without needing to code cloud sync in-game, but with Steam Workshop support planned for _Tallowmere 2_, I figure in-game cloud savefile management should be a thing.
+_Tallowmere_ used Steam's Auto-Cloud without needing to code cloud sync in-game, but with Steam Workshop support planned for _Tallowmere 2_, in-game cloud savefile management should exist.
 
 ---
 
 ## Links
-- Steamworks Documentation:
-  - [Steam Cloud overview](https://partner.steamgames.com/doc/features/cloud)
-  - [ISteamRemoteStorage API reference](https://partner.steamgames.com/doc/api/ISteamRemoteStorage)
+Steamworks Documentation:
+ - [Steam Cloud overview](https://partner.steamgames.com/doc/features/cloud)
+ - [ISteamRemoteStorage API reference](https://partner.steamgames.com/doc/api/ISteamRemoteStorage)
 
-- Steamworks.NET-Test:
-  - [SteamRemoteStorageTest.cs](https://github.com/rlabrecque/Steamworks.NET-Test/blob/master/Assets/Scripts/SteamRemoteStorageTest.cs)
+Steamworks.NET-Test:
+ - [SteamRemoteStorageTest.cs](https://github.com/rlabrecque/Steamworks.NET-Test/blob/master/Assets/Scripts/SteamRemoteStorageTest.cs)
 
 ---
 
@@ -70,3 +70,21 @@ SteamRemoteStorage.FileRead
 SteamRemoteStorage.SetSyncPlatforms
 SteamRemoteStorage.GetSyncPlatforms
 ```
+
+## Local file locations
+
+Steam Cloud file locations are managed by Steam.
+
+However, files that should not be synced to the cloud (eg _Tallowmere 2_'s `LocalSettings.ini` file) have their directory constructed via:
+
+```csharp
+Application.persistentDataPath + "/SteamAccounts/" + steamAccountID
+```
+...which equates to:
+
+**Windows:**
+```
+C:\Users\%USERPROFILE%\AppData\LocalLow\Chris McFarland\Tallowmere 2\SteamAccounts\%STEAMID%\LocalSettings.ini
+```
+
+`%STEAMID%` will look like a bunch of numbers, which is unique to every Steam account, and cannot be changed by Valve nor the customer.
