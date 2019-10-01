@@ -1,3 +1,228 @@
+## [Version 0.0.15](https://github.com/ChrisNZL/Tallowmere2/milestone/14) – 2 October, 2019
+
+### NEW
+- **Lady Tallowmere** has a wand now…?
+- **Magic Mirror:**
+    - Allows you to change your character.
+    - Certain characters start locked. Unlock by playing the game.
+- **Pedestals:**
+    - Pedestals contain Offerings and Curses.
+    - Will you accept what’s on offer?
+- **Demon Statues:** Added 50+ new rewards.
+- **Inventory tabs:**
+    - Blessings: Did someone say “meow”?
+    - Attributes: Shows info for the modifiers you acquire.
+    - Journal: Shows gameplay stats.
+- **Potions:** Added new potion types.
+- **Weapon Selector:** Replaces the old Weapon Wheel.
+- **Achievements:** Added 80+ achievements.
+- **Leaderboards:**
+    - Scores are submitted automatically.
+    - Scores are filtered between version numbers and number of players per run.
+- **Music:** Added new music tracks.
+- **Art:** Implemented new loading screen and title artwork. Illustrated by Eric Grimoire.
+
+### STEAM
+- **Added:**
+    - Steam Achievements.
+    - Steam Cloud Saves.
+    - Steam Leaderboards.
+- **File Management:**
+    - Account.t2, Options.t2, and SavedGame.XXX.t2 files are now handled by Steam Cloud. As such, options, high scores, and saved games will not be automatically carried over from v0.0.14.
+    - LocalSettings.ini has been moved to a unique folder for each Steam account.
+
+### ROOM MODIFIERS
+- **From The Grave:** Added.
+
+### ITEM MODIFIERS
+- **Luck:** Added.
+- **Magnetism:** Added.
+- **Deathstrike:** Added visual effects upon proc.
+- **Lifesteal:**
+    - Lifesteal has been split into +Lifesteal and +Lifesteal Chance.
+    - If your creature is only altered by one +Lifesteal or one +Lifesteal Chance modifier, the other modifier will have a default value of +1 or +5% respectively.
+
+### GAMEPLAY CHANGES
+- **Combat:** Keys can now hurt enemies.
+- **Enemy AI:** Adjusted behaviour when hiding behind UI elements.
+- **Healing:** Receiving a heal from Lady Tallowmere now clears poison debuffs.
+- **Lightning:** Now makes grenades explode.
+- **Melee Weapons:** Added attack animations. Improved hit detection.
+- **Merchant:** Items sold to the Merchant are now worth 50% of their purchase price.
+- **Ranged Weapons:** Bows and Zaerie buzzsaws now have a slight rotation delay when aiming.
+- **Room Transitions:** Transitions are now faster.
+- **Traps:** Line-of-sight traps now have glowing eyes when they are ready to fire.
+- **Weapon Rack:** Most weapons now start locked. Unlock by playing the game.
+- **Weapons:** Added base knockback to most weapons.
+- **Zaeries:**
+    - Reduced buzzsaw hit radius.
+    - Zaeries are now pushed back when receiving melee damage.
+    - Disabled Golden Zaeries for now.
+
+### COSMETIC CHANGES
+- **Couch Co-op:**
+   - Added player names to each HUD.
+   - Enhanced HUD colour styling.
+   - Input devices can now be reassigned mid-game.
+   - Inventory and Merchant menus now display the player’s name.
+   - Player names can now be edited mid-game by going Esc > Options > Input.
+   - The “Assign Devices” window now uses player names, colours, and character portraits when possible.
+- **Creatures:**
+   - Certain characters have been given a new look.
+   - Enhanced walking animations.
+   - Stunned creatures now tilt their necks.
+- **Cutscenes:** Added a cutscene system. Yes, they are skippable.
+- **Debug Log:**
+   - Now bound to F2 by default.
+   - Enhanced formatting.
+   - Pressing Esc now closes the log.
+   - Log's file path is now shown and clickable.
+- **Explosions:** Improved juiciness.
+- **Flail Knights:** Flails now break apart upon death.
+- **Grenades:** Improved juiciness.
+- **High Scores & Achievements:** Now grouped under Triumphs.
+- **Input:**
+   - Keyboard key rebinding now supports Alt, Ctrl, and Shift modifiers.
+   - Keyboard keys 1-9 now change weapons and menu tabs.
+   - Keyboard and button bindings can now be reset.
+   - Pressing the key or button for opening the Inventory menu now also closes the Inventory menu.
+- **Options:** Added options for auto-saving, controller vibration, decal limits, floating combat text, mouse cursor, particle densities, post-processing effects, and soot.
+- **Notes:** Added license and version acknowledgements.
+- **Pause Menu:** Added button glyphs when using a controller.
+- **Physics:** Doors now shake when objects collide.
+- **Rich Presence:**
+   - Added a “Lamenting death” status.
+   - Added privacy options to use rich presence or not. Enabled by default.
+   - Enhanced various menu-related statuses.
+- **Stunned Overlay:** Added a timer line.
+- **Stuns:** Improved particle juiciness.
+- **Treasure Chests:** Enhanced sparkles.
+- **UI:**
+   - Added new notification system.
+   - Added LB/RB icons beside tabs when using a controller.
+   - Added sound effects to many UI events.
+   - Improved comparison indicators for showing if an item is new, better, or worse.
+   - Improved how “Critical Error” messages are displayed.
+   - Notes are now scrollable.
+   - Revamped the “Play” category.
+- **Weapons:** Added mechanic descriptions.
+
+### FIXES
+- **Archers:** Fixed bow rotations not resetting when resuming patrolling.
+- **Blood:**
+   - Disabling blood in the options now works correctly. Purple smoke puffs and extra sparks now appear when blood is disabled.
+   - Fixed decals not persisting correctly.
+- **Controller:** Fixed Start button being able to be assigned to actions.
+- **Controller:** Fixed certain PlayStation controller glyphs missing.
+- **Couch Co-op:**
+   - Fixed being able to attack while reviving a teammate.
+   - Fixed being able to use Weapon Selector while reviving a teammate.
+   - Fixed camera not working properly after using the Weapon Rack.
+   - Fixed enemies not spawning enough souls.
+   - Fixed HUDs being positioned incorrectly in 4-player games.
+   - Fixed some controller issues.
+   - Fixed treasure chest UI not showing.
+   - Players can now use their Weapon Selector at the same time.
+- **Deathstrike:**
+   - Fixed proc rolling on every hit rather than first hit.
+   - Fixed being able to proc on player creatures.
+- **Elemental Staff:**
+   - Fixed being able to pickup items while attacking.
+   - Fixed projectiles not colliding with spikes.
+   - Fixed projectiles not hitting target if target was too close.
+   - Fixed staff position looking dorky while being stunned.
+- **Enemies:** Fixed eye glows not fading sometimes.
+- **Katana:**
+   - Fixed being able to teleport behind locked doors.
+   - Fixed certain creatures not using correct teleportation sprites.
+   - Fixed positioning issues.
+- **Giblets:**
+   - Fixed blood sometimes not spurting.
+   - Fixed decapitated Elite heads being small.
+   - Fixed dismembered body parts not applying their correct east or west scaling when loading a saved game.
+- **Grenades:** Fixed dust particles emitting incorrectly upon collision.
+- **Input:**
+   - Fixed “Previous Item” and “Next Item” actions not always working.
+   - Fixed being able to attack while drinking a potion.
+   - Fixed being able to pickup items while drinking a potion.
+   - Fixed being able to switch weapons while swinging a weapon or drinking a potion.
+   - Fixed Flails always swinging after throwing a key.
+   - Fixed issues when transitioning from menus back to gameplay.
+   - Fixed issues with using Weapon Selector in front of interactable objects.
+- **Melee Weapons:** Fixed swoosh sprites persisting while stunned.
+- **Merchant:** Fixed Purchase buttons being enabled if player had insufficient gold.
+- **Modifiers:** Fixed projectile size modifiers not affecting lightning bolts.
+- **Movement:**
+   - Fixed being able to hump a wall and not fall down.
+   - Fixed getting stuck if your back was against a wall with your shield raised.
+- **Physics:**
+   - Fixed being able to throw keys through walls.
+   - Fixed keys and players getting stuck under waypoints.
+- **Projectiles:** Fixed hit detection issues.
+- **Poison:** Fixed poison ticks not dealing enough damage.
+- **Poison Boomerang:** Fixed incorrect particles being used.
+- **Poison Bow:** Fixed poison particles not dripping from arrows.
+- **Saving:** Fixed a savefile issue.
+- **Title Screen:** Fixed button sequence logic.
+- **Treasure Chests:** Fixed Elemental Staffs showing wrong element styles.
+- **UI:**
+   - Fixed “Critical Health” text overlapping treasure chest UI.
+   - Fixed alert box sounds not always playing.
+   - Fixed button appearance in certain menus.
+   - Fixed button glyphs not updating when switching between keyboard and controller input.
+   - Fixed Demon Statue UI not hiding upon player death.
+   - Fixed debuff timers showing incorrect durations after loading a saved game.
+   - Fixed flavour text not showing on items with Item Tier 2 or higher.
+   - Fixed menus not remembering which tabs were selected.
+   - Fixed Pause Menu not remembering which button you had chosen previously.
+   - Fixed ranged markers overlapping stunned indicators.
+   - Fixed red hit overlay persisting when returning to title.
+   - Fixed treasure chest UI being positioned incorrectly at times.
+   - Fixed various menu styles being outdated in places.
+   - Fixed various UI elements not hiding in certain cases.
+- **Weapon Selector:** Fixed weapons being angled incorrectly after being selected.
+- **Zaeries:**
+   - Fixed buzzsaws pointing south when spawning.
+   - Fixed stunned indicators being positioned incorrectly.
+
+### KNOWN ISSUES
+- **Online Co-op:**
+   - Disabled for this version.
+   - Will be re-enabled in a future version once bugs are fixed.
+- **Windows:** If Windows’ DPI scaling is greater than the default setting, certain buttons and tabs might not be clickable.
+- **Sound Effects:** Many sounds have not been added yet.
+- **Potions:**
+   - Descriptions are missing on many potions.
+   - Unique icons have not been added yet.
+- **Blood:** Splats on doors are not gelling properly.
+- **Couch Co-op:**
+   - Camera moves too much when entire party dies.
+   - Players are unable to walk through each other.
+   - Player HUDs are not resetting properly when playing subsequent couch co-op games with a smaller number of players. Please restart the game if it’s an issue.
+   - Player HUDs do not fit if screen resolution is too low.
+- **Doors:** “Find the key” messages do not specify which type of key to find.
+- **Enemy AI:** Creatures sometimes jump upwards without moving forward.
+- **Intermissions:** Unable to hurry the “The dungeon grows stronger…” message.
+- **Inventory:** Potion “Consume” button is not very helpful. Best to use the Quick Heal action without the inventory menu for now (default bindings: Q or Left Trigger).
+- **Items:** Names do not have rarity-based variations yet.
+- **Journal:** More work is needed, like being able to see which rewards you’ve received.
+- **Pedestal Offerings & Curses:**
+   - Certain curses might throw an error - please submit an issue if this occurs.
+   - Offerings are not being applied to all players during Couch Co-op.
+   - Many curses have not been implemented yet.
+- **Shields:** Need more.
+- **UI:** Scrollbar clicking-and-dragging can be wonky at times.
+- **Weapons:** Certain weapons don’t have all element variations implemented yet.
+
+### MISC
+- **Unity:** Updated to 2019.2.1f1.
+- **InControl:** Updated to 1.73.
+- **Steamworks:** Updated to 1.43.
+- **Dev Bar:** Disabled for now.
+- **Performance:** Improved.
+
+---
+
 ## [Version 0.0.14](https://github.com/ChrisNZL/Tallowmere2/milestone/13) – 5 February, 2019
 
 Gameplay changes:
