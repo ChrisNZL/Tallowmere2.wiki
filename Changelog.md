@@ -31,32 +31,58 @@
     - Account.t2, Options.t2, and SavedGame.XXX.t2 files are now handled by Steam Cloud. As such, options, high scores, and saved games will not be automatically carried over from v0.0.14.
     - LocalSettings.ini has been moved to a unique folder for each Steam account.
 
+### WEAPONS
+- **Added:** Poison Boomerang.
+
 ### ROOM MODIFIERS
-- **From The Grave:** Added.
+- **Added:** Bouncy, Bullet Hell, Flail Party, From the Grave, Heartless, Hearty, Penniless, and Tilted.
 
 ### ITEM MODIFIERS
-- **Luck:** Added.
-- **Magnetism:** Added.
+- **Added:** All Resist, Physical Resist, Arcane Resist, Poison Resist, Lightning Resist, Fire Resist, Chest Find, Gold Find, Health on Kill, Heart Find, Heart Healing, Lifesteal, Lifesteal Chance, Luck, Magnetism, Stun Immunity, Poison Immunity, and Bouncy.
 - **Deathstrike:** Added visual effects upon proc.
 - **Lifesteal:**
     - Lifesteal has been split into +Lifesteal and +Lifesteal Chance.
     - If your creature is only altered by one +Lifesteal or one +Lifesteal Chance modifier, the other modifier will have a default value of +1 or +5% respectively.
 
 ### GAMEPLAY CHANGES
+- **Co-op:**
+    - Enemies now have increased health when playing co-op.
+    - Reduced health-on-revival percentage from 50% to 25%.
 - **Combat:** Keys can now hurt enemies.
-- **Enemy AI:** Adjusted behaviour when hiding behind UI elements.
+- **Enemies:**
+    - Adjusted enemy AI behaviour when hiding behind UI elements.
+    - Adjusted enemy health to be tankier as the dungeon progresses.
+    - Reduced default heart drop chance from 33.3% to 25%.
+    - Reduced number of attacks per attack sequence in Rooms 1-10.
+- **Flail:** Slightly increased chain length.
 - **Healing:** Receiving a heal from Lady Tallowmere now clears poison debuffs.
+- **Health Regen:** Changed tick intervals from 1.2 secs to 0.8 secs.
+- **Items:**
+    - Chests and Merchants now roll loot rarities more generously, but not _too_ overpowered in the first 10 rooms.
+    - Increased gold values for item rarities and item tiers.
+    - Items sold to the Merchant are now worth 50% of their purchase price.
+    - Tweaked rarity rolling to expect a range of 150 rooms rather than 200 rooms.
 - **Lightning:** Now makes grenades explode.
+- **Lightning Orb:** Now hits its owner when attacking too close to a target.
 - **Melee Weapons:** Added attack animations. Improved hit detection.
-- **Merchant:** Items sold to the Merchant are now worth 50% of their purchase price.
 - **Ranged Weapons:** Bows and Zaerie buzzsaws now have a slight rotation delay when aiming.
 - **Room Transitions:** Transitions are now faster.
-- **Traps:** Line-of-sight traps now have glowing eyes when they are ready to fire.
+- **Shields:** Increased base +Max Health from 5 to 10.
+- **Stuns:** Shortened default stun duration from 2 seconds to 1.8 seconds.
+- **Traps:**
+    - Increased line-of-sight trap spawn chance from 17% to 18%.
+    - Line-of-sight traps now have glowing eyes when they are ready to fire.
+    - Pinwheel trap back-and-forth durations are now randomised.
+    - Prevented certain traps from appearing in Room 1.
 - **Weapon Rack:** Most weapons now start locked. Unlock by playing the game.
-- **Weapons:** Added base knockback to most weapons.
+- **Weapons:**
+    - Added base knockback to most weapons.
+    - Slightly decreased extra damage that each item tier gives.
 - **Zaeries:**
+    - Added a cap of how many Zaeries can spawn in each room.
     - Reduced buzzsaw hit radius.
     - Zaeries are now pushed back when receiving melee damage.
+    - Zaeries no longer drop hearts.
     - Disabled Golden Zaeries for now.
 
 ### COSMETIC CHANGES
@@ -69,6 +95,7 @@
    - The “Assign Devices” window now uses player names, colours, and character portraits when possible.
 - **Creatures:**
    - Certain characters have been given a new look.
+   - Creature eyes now blink.
    - Enhanced walking animations.
    - Stunned creatures now tilt their necks.
 - **Cutscenes:** Added a cutscene system. Yes, they are skippable.
@@ -99,8 +126,10 @@
 - **Treasure Chests:** Enhanced sparkles.
 - **UI:**
    - Added new notification system.
+   - Added a slight glow when selecting a menu item.
    - Added LB/RB icons beside tabs when using a controller.
    - Added sound effects to many UI events.
+   - Character portraits now flash red when receiving damage.
    - Improved comparison indicators for showing if an item is new, better, or worse.
    - Improved how “Critical Error” messages are displayed.
    - Notes are now scrollable.
@@ -119,6 +148,7 @@
    - Fixed being able to use Weapon Selector while reviving a teammate.
    - Fixed camera not working properly after using the Weapon Rack.
    - Fixed enemies not spawning enough souls.
+   - Fixed fallen player bodies being animated.
    - Fixed HUDs being positioned incorrectly in 4-player games.
    - Fixed some controller issues.
    - Fixed treasure chest UI not showing.
@@ -127,20 +157,22 @@
    - Fixed proc rolling on every hit rather than first hit.
    - Fixed being able to proc on player creatures.
 - **Elemental Staff:**
+   - Fixed an issue that could prevent creature movement.
    - Fixed being able to pickup items while attacking.
-   - Fixed projectiles not colliding with spikes.
+   - Fixed projectiles not colliding with walls and spikes.
    - Fixed projectiles not hitting target if target was too close.
    - Fixed staff position looking dorky while being stunned.
+   - Fixed staffs not resetting their attack state properly.
 - **Enemies:** Fixed eye glows not fading sometimes.
-- **Katana:**
-   - Fixed being able to teleport behind locked doors.
-   - Fixed certain creatures not using correct teleportation sprites.
-   - Fixed positioning issues.
+- **Flail:**
+    - Fixed Flails applying first-frame-swing damage erroneously.
+    - Fixed Flails not consistently applying damage.
 - **Giblets:**
    - Fixed blood sometimes not spurting.
    - Fixed decapitated Elite heads being small.
    - Fixed dismembered body parts not applying their correct east or west scaling when loading a saved game.
 - **Grenades:** Fixed dust particles emitting incorrectly upon collision.
+- **High Scores:** Fixed character levels not being saved to high scores.
 - **Input:**
    - Fixed “Previous Item” and “Next Item” actions not always working.
    - Fixed being able to attack while drinking a potion.
@@ -149,6 +181,10 @@
    - Fixed Flails always swinging after throwing a key.
    - Fixed issues when transitioning from menus back to gameplay.
    - Fixed issues with using Weapon Selector in front of interactable objects.
+- **Katana:**
+   - Fixed being able to teleport behind locked doors.
+   - Fixed certain creatures not using correct teleportation sprites.
+   - Fixed positioning issues.
 - **Melee Weapons:** Fixed swoosh sprites persisting while stunned.
 - **Merchant:** Fixed Purchase buttons being enabled if player had insufficient gold.
 - **Modifiers:** Fixed projectile size modifiers not affecting lightning bolts.
@@ -157,6 +193,7 @@
    - Fixed getting stuck if your back was against a wall with your shield raised.
 - **Physics:**
    - Fixed being able to throw keys through walls.
+   - Fixed creature grounded checks triggering when resuming the game.
    - Fixed keys and players getting stuck under waypoints.
 - **Projectiles:** Fixed hit detection issues.
 - **Poison:** Fixed poison ticks not dealing enough damage.
@@ -170,9 +207,14 @@
    - Fixed alert box sounds not always playing.
    - Fixed button appearance in certain menus.
    - Fixed button glyphs not updating when switching between keyboard and controller input.
+   - Fixed certain menu sounds not playing if game was paused.
+   - Fixed Debug Log showing incorrect frame numbers.
    - Fixed Demon Statue UI not hiding upon player death.
    - Fixed debuff timers showing incorrect durations after loading a saved game.
    - Fixed flavour text not showing on items with Item Tier 2 or higher.
+   - Fixed floating combat texts not clearing when returning to title screen.
+   - Fixed font sizes sometimes being too small on chest UI pop-ups.
+   - Fixed menu item text not being truncated if text was too long.
    - Fixed menus not remembering which tabs were selected.
    - Fixed Pause Menu not remembering which button you had chosen previously.
    - Fixed ranged markers overlapping stunned indicators.
@@ -216,8 +258,10 @@
 
 ### MISC
 - **Unity:** Updated to 2019.2.1f1.
+- **Unity Post Processing Effects:** Updated to 2.1.7.
 - **InControl:** Updated to 1.73.
 - **Steamworks:** Updated to 1.43.
+- **Relay Server:** Enabled runtime INI checking to allow server to enter a pending shutdown mode, prohibiting new client connections.
 - **Dev Bar:** Disabled for now.
 - **Performance:** Improved.
 
