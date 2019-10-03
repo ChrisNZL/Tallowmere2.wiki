@@ -25,7 +25,7 @@ SteamRemoteStorage.FileForget // Deletes the file from remote storage, but leave
 SteamRemoteStorage.FileDelete // Deletes a file from the local disk, and propagates that delete to the cloud.
 SteamRemoteStorage.FileExists
 SteamRemoteStorage.FilePersisted // Returns `true` if the file exists and the file is persisted in the Steam Cloud; returns `false` if FileForget was called on it and is only available locally.
-SteamRemoteStorage.GetFileSize
+SteamRemoteStorage.GetFileSize // WARNING: Can return a positive value even if the file has been deleted. Use `FileExists` to properly determine if a file exists first.
 SteamRemoteStorage.GetFileTimestamp
 SteamRemoteStorage.GetFileCount
 SteamRemoteStorage.GetFileNameAndSize
