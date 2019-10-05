@@ -1,3 +1,10 @@
+## [Version 0.0.15a](https://github.com/ChrisNZL/Tallowmere2/milestone/15) – 4 October, 2019
+
+### STEAM
+- Fixed an issue where loading could stall if Steam Cloud tried to find a deleted file.
+
+---
+
 ## [Version 0.0.15](https://github.com/ChrisNZL/Tallowmere2/milestone/14) – 2 October, 2019
 
 ### NEW
