@@ -1,3 +1,28 @@
+## [Version 0.0.15b](https://github.com/ChrisNZL/Tallowmere2/milestone/17) – 7 October, 2019
+
+### FIXES
+- **Demon Statues:** Fixed rewards not parsing strings correctly.
+- **Inventory:** Hopefully fixed an error when attempting to equip an item.
+- **Potions:** Hopefully fixed an error when consuming a potion via the Inventory menu.
+
+- **Projectiles:**
+  - Hopefully fixed collision errors.
+  - If errors involving `Projectile.ProcessCollisionAndOrCollider` still occur, please submit further reports. 
+
+- **Saved Games:**
+  - Fixed an issue where certain Steam Cloud savefiles were not being loaded at startup.
+  - Hopefully fixed an issue where certain Blessings were causing savefiles to fail to load.
+
+- **Stone of Diashan:** Fixed an error that could occur if an enemy died prematurely.
+
+- **INI:** Fixed a boolean import issue.
+
+### IMPROVEMENTS
+
+- **Debug Log:** Improved output for easier-to-read error logging.
+
+---
+
 ## [Version 0.0.15a](https://github.com/ChrisNZL/Tallowmere2/milestone/15) – 4 October, 2019
 
 ### STEAM
