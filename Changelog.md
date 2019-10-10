@@ -1,5 +1,31 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.0.15c](https://github.com/ChrisNZL/Tallowmere2/milestone/18) – 11 October, 2019
+
+### FIXES & IMPROVEMENTS
+
+- **Cutscene Skipping:**
+  - Added confirmation notifications for offerings and curses when skipping pedestal cutscenes.
+  - Fixed camera sometimes stalling.
+  - Fixed pedestal offering objects not disappearing.
+  - Stone of Diashan: Fixed enemies dying slowly post-cutscene.
+
+- **Demon Statues:** Fixed a "+0 Gold Find" bonus reward issue.
+
+- **Pedestals:**
+  - Added a special sentence if no curse is present.
+  - Fixed an error if no curse had been rolled.
+
+- **Projectiles:**
+  - Fixed many collision errors, mainly involving Boomerangs.
+  - If collision errors still occur, please submit further bug reports.
+
+- **Debugging:**
+  - Added version info to bottom-left corner of most screens.
+  - Debug Log (macOS): Fixed log path not behaving correctly.
+
+---
+
 ## [Version 0.0.15b](https://github.com/ChrisNZL/Tallowmere2/milestone/17) – 7 October, 2019
 
 ### FIXES
