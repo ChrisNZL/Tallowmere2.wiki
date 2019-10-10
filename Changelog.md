@@ -1,3 +1,5 @@
+⚠ **WARNING:** Potential spoilers below.
+
 ## [Version 0.0.15b](https://github.com/ChrisNZL/Tallowmere2/milestone/17) – 7 October, 2019
 
 ### FIXES
