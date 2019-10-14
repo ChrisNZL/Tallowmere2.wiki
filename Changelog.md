@@ -1,5 +1,37 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.0.15d](https://github.com/ChrisNZL/Tallowmere2/milestone/19) – 14 October, 2019
+
+### FIXES & IMPROVEMENTS
+
+- **Boomerangs:**
+    - Fixed inconsistent speeds occurring at different frame rates.
+    - Fixed being able to fly out of bounds without returning.
+
+- **Magic Mirror:** Fixed a positioning issue.
+
+- **Projectiles:**
+    - Owner-hit-prevention duration changed from `0.15 secs` to `0.50 secs`.
+    - Owner-hit-prevention now ends early when colliding with blocks.
+    - Improved hit detection; collisions are now processed within `FixedUpdate` rather than `Update`.
+    - Fixed being able to block your own projectiles when raising shield immediately after attacking.
+
+- **Pedestals:** Fixed a crash that could occur during cutscenes.
+
+- **Output Log:**
+    - Upon startup, if a previous log file exists, a copy will be made named `Tallowmere2_OutputLog_PreviousSession.txt`.
+    - Added local date to log upon startup.
+
+### INTERNAL
+
+To help resolve physics issues:
+
+- **Maximum Allowed Timestep:** Changed from `0.333 secs` to `0.10 secs`.
+
+- **Maximum Particle Timestep:** Changed from `0.03 secs` to `0.10 secs`.
+
+---
+
 ## [Version 0.0.15c](https://github.com/ChrisNZL/Tallowmere2/milestone/18) – 11 October, 2019
 
 ### FIXES & IMPROVEMENTS
