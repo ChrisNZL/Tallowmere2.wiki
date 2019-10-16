@@ -113,8 +113,13 @@ If Unity Remote 5 doesn't mirror your Editor's screen, troubleshooting suggestio
 
 - **Ensure Unity's Android tool paths are correct:**
    - On Windows, go Unity Editor > Edit > Preferences > External Tools.
-   - Ensure the various tick boxes for JDK, Android SDK, Android NDK are selected.
+   - Ensure the various tick boxes for JDK, Android SDK, and Android NDK are selected.
    - If desired, you can untick them and attempt to locate the directories yourself, but the defaults should be correct if you installed Unity via Unity Hub with Android Build Support selected.
+
+- **Change device to "None" and then back to "Any":**
+   - If Unity Remote 5 was working previously, go:
+      - Unity Editor > Edit > Project Settings > Editor > Device.
+      - Change the drop-down to `None`, then change it to `Any Android Device` again. This sometimes restores functionality without having to restart anything.
 
 ## Compiling an APK
 
