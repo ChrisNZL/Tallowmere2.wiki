@@ -1,5 +1,71 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.0.16](https://github.com/ChrisNZL/Tallowmere2/milestone/20) – 26 November, 2019
+
+### MOBILE
+
+- **General:**
+  - Added a Heal button, which shows when your health is below a certain percentage (default: 75%).
+  - Added visible movement arrows.
+  - Added touch scrolling for many menus.
+  - Added touch detection for Magic Mirror and Weapon Rack.
+  - Added many options for configuring button positions, styling, and layout orders.
+  - Enhanced the bottom buttons for Pause, Inventory, and Weapon Selector.
+
+- **Treasure Chests:**
+  - Interaction flow now starts with "Inspect", followed by "Take".
+  - Camera now shifts appropriately when inspecting to cater for items containing many stats.
+
+- **Saving:** Game now saves automatically when the app is minimised (when possible).
+
+- **Debug Log:**
+  - If an error message is shown, tapping the message now shows the Debug Log.
+  - Debug Log can also be shown via Options > Advanced.
+
+### FIXES & IMPROVEMENTS
+
+- **Cutscenes:** Improved alert box skipping.
+
+- **Item Management:**
+  - Removed the context menu when attempting to manage a Weapon or Shield.
+  - Defaults to "Equip" for now.
+  - Will re-instate context menu with further management actions later.
+
+- **Loading Screen:** Enhanced particles and diamonds.
+
+- **Menus:**
+  - Room Name and Player HUD are now hidden in some cases to prevent UI clutter.
+  - Improved input prompt handling for Couch Co-op player name editing.
+  - Improved message handling if no Internet connection is present.
+  - Improved UI scaling handling.
+  - Enhanced pause menu when using a controller.
+  - Slimmed down the Notes > Info category.
+
+- **Network Requests:** Added a 5-second timeout.
+
+- **Options:** Default values for most options are now displayed.
+
+- **Saved Games:** Added a button to delete individual saved games.
+
+- **Weapon Rack:** Updated left/right button styles.
+
+- **Errors Be Gone:**
+  - Errors now log further details, such as room number, room modifiers, game state stack, and more.
+  - Fixed a crash that could occur after viewing your inventory and returning to title.
+  - Fixed an error that could occur during initial cutscene.
+  - Fixed an error that could occur when retrieving list of online games.
+  - Fixed back buttons showing incorrect text sometimes.
+  - Fixed confirm buttons having incorrect widths sometimes.
+  - Fixed controller button glyphs showing behind padlock for locked weapons on Weapon Rack.
+  - Fixed default player names in Couch Co-op being incorrect.
+  - Fixed getting stuck between spikes and blocks if frame rate was low.
+  - Fixed projectiles rotating too fast sometimes.
+  - Fixed showing the "Dead Again" message upon first death.
+  - Fixed speech bubble positions being incorrect on mobile.
+  - Fixed title logo showing blood if blood option was disabled.
+
+---
+
 ## [Version 0.0.15d](https://github.com/ChrisNZL/Tallowmere2/milestone/19) – 14 October, 2019
 
 ### FIXES & IMPROVEMENTS
