@@ -4,6 +4,8 @@
 
 ### MOBILE
 
+- **iPhones & iPads:** Targeting iOS 13 for TestFlight.
+
 - **General:**
   - Added a Heal button, which shows when your health is below a certain percentage (default: 75%).
   - Added visible movement arrows.
