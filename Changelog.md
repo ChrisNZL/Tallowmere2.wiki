@@ -1,5 +1,26 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.0.17](https://github.com/ChrisNZL/Tallowmere2/milestone/21) – 8 December, 2019
+
+### NEW
+
+- **Feedback Window:**
+  - Added a Feedback Window, available from the title screen and pause menu.
+  - Allows you to submit anonymised general feedback, ideas, suggestions, and bug reports from inside the game.
+  - Upon successful submission, you will be given a unique Feedback ID, which you can optionally then tell the developer manually (via email, Discord, Twitter, etc) if you'd like your report to be investigated further.
+
+- **Automatic Error Reporting:**
+  - A new option has been added: "Share Errors". Enabled by default. Listed under Options > Advanced.
+  - If enabled, when the game encounters a critical error, the game will attempt to automatically submit an anonymised error report to the developer.
+  - Info about the submission's success (including Feedback ID) will be logged in the Debug Log (default key: <kbd>F2</kbd>).
+
+### FIXES 
+
+- **Katanas:** Fixed being unable to hit Zaeries.
+- **Secret Dev Area:** Fixed being encounterable late-game.
+
+---
+
 ## [Version 0.0.16](https://github.com/ChrisNZL/Tallowmere2/milestone/20) – 26 November, 2019
 
 ### MOBILE
