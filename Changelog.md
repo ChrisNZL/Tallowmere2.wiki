@@ -1,5 +1,14 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.0.17a](https://github.com/ChrisNZL/Tallowmere2/milestone/23) – 13 December, 2019
+
+### FIXES
+
+- **Looting:** Fixed an error that could occur when acquiring an item.
+- **Bug Reports:** Fixed logs not sending current-frame debug info.
+
+---
+
 ## [Version 0.0.17](https://github.com/ChrisNZL/Tallowmere2/milestone/21) – 8 December, 2019
 
 ### NEW
