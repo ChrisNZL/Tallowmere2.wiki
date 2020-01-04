@@ -1,5 +1,24 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.0.18](https://github.com/ChrisNZL/Tallowmere2/milestone/22) – 5 January, 2020
+
+### FIXES & IMPROVEMENTS
+
+**Couch Co-op:**
+- Fixed allowing any player to navigate inventory and merchant menus.
+- Fixed errors when refreshing merchant stock.
+- Fixed errors when selling items.
+- Fixed menus not showing correct LB/RB glyphs.
+- Fixed merchant buyback tab not showing weapons and shields. (potions are still missing)
+- Fixed merchant menu displaying incorrect player names.
+
+**Logging:**
+- Increased auto bug report rate limit from 10 seconds to 5 minutes.
+- Optimised feedback and bug submissions to only send necessary savefiles.
+- Steam: Tidied up initialisation logging.
+
+---
+
 ## [Version 0.0.17a](https://github.com/ChrisNZL/Tallowmere2/milestone/23) – 13 December, 2019
 
 ### FIXES
