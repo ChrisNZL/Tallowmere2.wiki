@@ -1,5 +1,173 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.0](https://github.com/ChrisNZL/Tallowmere2/milestone/16) – 4 March, 2020
+
+**Due to gameplay changes:**
+- A new Steam leaderboard for 0.1.x has been created.
+- Saved games from older versions will be incompatible.
+
+### NEW
+
+**Weapon variations added:**
+- Arcane Axe
+- Ember Axe
+- Lightning Axe
+- Toxic Axe
+- Lightning Grenade
+- Toxic Grenade
+
+**Enemy variations added:**
+- Arcane Warrior
+- Ember Warrior
+- Lightning Warrior
+- Toxic Warrior
+- Lightning Grenadier
+- Toxic Grenadier
+
+**Gameplay changes:**
+- **Pedestals:** Curseless-offering rolls now have a 10% Luck cap.
+- **Storm Cloud:** Now only casts lightning if your shield is lowered.
+- **Enemies:** Extra enemies from curses and room modifiers no longer drop gold nor souls.
+
+**Options added:**
+- **Screen Bounds:** Adjusts the UI margin around the screen.
+
+
+### FIXES & IMPROVEMENTS
+
+**Controllers:**
+- Game now pauses if a controller disconnects mid-game.
+- **macOS:** Added additional Xbox 360 controller support.
+
+**Couch Co-op:**
+- Added grace period after reviving that prevents damage.
+- Added player names and colours when using the Demon Statue, Magic Mirror, and Weapon Rack.
+- Souls now match player colours.
+- Demon Statue arrows now match player colours.
+- Game now soft pauses when using a Demon Statue outside the home room.
+- Reviving now requires the Interact action remain held, rather than pressed once.
+- Fixed being able to trigger room transitions if a player was fallen.
+- Fixed being able to use waypoints if a player was fallen.
+- Fixed chest UI issues.
+- Fixed fallen player heads being angled incorrectly.
+- Fixed fallen players performing potion animations.
+- Fixed fallen players receiving heals.
+- Fixed fallen players standing up upon game load.
+- Fixed HUD souls overlapping certain UI elements.
+- Fixed incorrect amount of HUDs sometimes appearing with subsequent loads.
+- Fixed incorrect particle positions on fallen players.
+- Fixed non-current player input modifying UI button states.
+- Fixed player HUDs being positioned incorrectly upon subsequent loads.
+- Fixed poisoned and stunned UIs looking like all players were affected.
+
+**Demon Statues:**
+- Enhanced selected icons.
+- Fixed attributes not recalculating after receiving rewards.
+- Fixed certain rewards consuming two soul groups.
+- Fixed unique Mystery Rewards being rolled multiple times per run.
+- Fixed Pain Limit number parsing issue.
+
+**Error Handling:**
+- Added alert if a repeating error is detected.
+- Feedback Submitter now gracefully handles an impending repeating-error crash.
+
+**Inventory:**
+- Added Health Regen to the Attributes tab.
+- Fixed Potions tab not resetting with Quick Restart.
+- Fixed errors regarding null item references.
+- Fixed right panel not scrolling.
+
+**Loading Screen:**
+- Enhanced progress indicators.
+- Fixed kitten sizing.
+
+**Menus:**
+- Added button glows when using mouse.
+- Improved About panel.
+- Improved Feedback Window.
+- Fixed Input categories displaying incorrect button text.
+- Fixed color tags appearing on truncated menu items.
+- Fixed mouse cursor hiding abnormally.
+- Fixed title text not updating.
+
+**Merchant:**
+- Moved "Your Gold" to the top of the UI.
+- Gold count is now animated upon change.
+- Added messages for insufficient gold.
+
+**Mobile:**
+- Game now pauses when app becomes minimised if possible.
+- Menus: Vertical up/down arrows are now brighter.
+- Movement Arrows: Default horizontal position is now 20% instead of 10%.
+- Pause Menu: Tapping an empty area no longer unpauses the game. Please tap the "Resume" button instead.
+- Resolution: 540p is now the smallest, down from 720p.
+- Screen Bounds: Improved curved screen detection.
+- UI Scaling: 100% is now the default, down from 120%.
+- Weapon Info: Now hides during conversations.
+- Android: Fixed supported controller info not being scrollable.
+- iOS: Home screen indicator now requires two swipes to activate.
+- iOS: Fixed bottom buttons overlapping the home screen indicator.
+
+**Physics:**
+- Addressed creatures and small objects clinging to walls.
+- Fixed keys sticking between spikes and walls.
+- Fixed gravity issues.
+
+**Potions:**
+- Added missing descriptions.
+- Added message when unable to consume via Inventory menu.
+- Fixed being unable to consume via Inventory menu.
+
+**Rooms:**
+- Fixed gib-related room transition errors.
+- Fixed late-game rooms not always rolling room modifiers.
+- Fixed shields not staying raised between transitions.
+
+**Saving:**
+- Auto-save now occurs before revealing a new room.
+- Fixed a projectile-related error that could occur when saving.
+
+**Other:**
+- **Achievements:** Added filters for categories and earned statuses.
+- **Boomerangs:** Fixed an error.
+- **Feedback Window:** Added sound effects.
+- **Health Regen:** Fixed inconsistent tick recalcuations.
+- **Intermissions:** Fixed text not using UI Scale.
+- **Kittens:** Fixed slain kitten blessing types being rerollable in a single run.
+- **Poison:** Added new tick sound.
+- **Projectiles:** Addressed a collision error.
+- **Speech Bubbles:** Fixed sprite issues.
+- **Title Screen:** Fixed particles scaling incorrectly at different resolutions.
+- **Wall Torches:** Fixed volume being too loud.
+- **Weapon Selector:** Fixed an out-of-range error.
+- **Weapon Unlocking:** Fixed kills not counting for certain elemental weapons.
+- Fixed an error that could occur when collecting a coin or soul.
+- Fixed an element-related error that could occur when slaying an enemy.
+
+### SETTINGS
+
+**The following settings are now saved locally per device and no longer sync to the cloud:**
+- Anti-aliasing
+- Cosmetic Effects
+- Debris & Decal Limits
+- Fullscreen
+- Screen Resolution
+- Target Frame Rate
+- Touchscreen Button Positions
+- UI Scale
+- Vertical Sync
+- Volume
+- XInput
+
+### INTERNAL
+
+- Updated Unity to 2019.2.21f1.
+- Updated Post Processing to 2.3.0.
+- Updated InControl to 1.7.4.
+
+
+---
+
 ## [Version 0.0.18](https://github.com/ChrisNZL/Tallowmere2/milestone/22) – 5 January, 2020
 
 ### FIXES & IMPROVEMENTS
