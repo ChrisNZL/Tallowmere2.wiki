@@ -1,5 +1,46 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.2](https://github.com/ChrisNZL/Tallowmere2/milestone/25) – 17 March, 2020
+
+### FIXES
+
+- Addressed null issue during home room cutscene.
+
+---
+
+## [Version 0.1.1](https://github.com/ChrisNZL/Tallowmere2/milestone/24) – 16 March, 2020
+
+### FIXES & IMPROVEMENTS
+
+**Controllers:**
+- Windows & macOS:
+  - Added option to choose Controller Input Module.
+  - "InControl Native" and "InControl Legacy" are the available modules for now.
+
+- iOS:
+  - Fixed pause button not working.
+
+**Room Transitions:**
+- Fixed gib pooling errors.
+
+**iOS:**
+- Fixed incorrect screen resolution defaults on iPads.
+- Fixed movement arrows not updating position on screen resolution change.
+
+**Title Screen:**
+- Pressing Esc now prompts to exit.
+
+**Weapons:**
+- Boomerang: No longer hits kittens.
+- Quick Restart: Fixed elemental variations not being granted.
+- Fixed null errors.
+
+### INTERNAL
+
+- Updated InControl to 1.8.0.
+
+---
+
 ## [Version 0.1.0](https://github.com/ChrisNZL/Tallowmere2/milestone/16) – 4 March, 2020
 
 **Due to gameplay changes:**
