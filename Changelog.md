@@ -1,5 +1,71 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.3](https://github.com/ChrisNZL/Tallowmere2/milestone/26) – 20 April, 2020
+
+### ONLINE CO-OP
+
+Online Co-op is now available. Use the **Join** and **Host** tabs in the Play category.
+
+**Game Flow:**
+- Each game supports up to 4 players.
+- When starting a new game, the initial player chooses a server, specifies the game name, and optionally can add a password.
+- Once the game is created, the initial player acts as the captain, and other players can join.
+- Once the party transitions from Tallowmere's Keep to Room 1, the game becomes "closed", preventing new players from joining.
+- If the party dies and returns to Tallowmere's Keep, the game re-opens (if there are enough player slots).
+
+**Chatting:**
+- The default key for chatting is <kbd>Y</kbd>.
+- Custom emotes can be used by starting a message with `/me` or `/e`.
+
+**Party:**
+- Chests are reserved per player.
+- Gold, hearts, and souls are instanced separately for each player.
+- Corridors and waypoints require all players to be together to activate.
+- Cutscenes have a "vote to skip" feature – mash your keys or buttons to vote.
+
+**Merchants:**
+- Items offered are available to the entire party.
+- Selling an item to the Merchant puts the item in the Merchant's Buy tab, allowing any player to buy the item.
+
+**Enemies:**
+- AI is controlled by the captain client.
+
+**Disconnections:**
+- If the captain disconnects, someone else becomes the captain.
+- If you disconnect, you can rejoin the same game as long as someone else is still in the game.
+- Idling for 12 minutes will result in being disconnected.
+- If all players leave the game, the game instance is destroyed.
+
+### SERVERS
+
+Servers are currently hosted and maintained by the developer.
+
+Each server can host up to 50 games (200 players), though these limits need to be tested further.
+
+- **Discord chat:** [tallowmere2.com/discord](https://tallowmere2.com/discord)
+- **Server status:** [tallowmere2.com/servers](https://tallowmere2.com/servers)
+
+### OTHER CHANGES
+
+- **Couch Co-op:** Added chat messages when a player becomes fallen or revived.
+- **Dungeons:** A dungeon is now considered "started" once Room 1 has been entered, rather than once the home room cutscene has played.
+- **Kitten Chambers:** The type of key required is now specified when trying to open a door.
+- **NPCs:** Added new dialogue sentences.
+- **Title Screen:** Added ability to display dynamic news.
+
+### FIXES & IMPROVEMENTS
+
+- **Steam:**
+  - If the game starts outside of Steam, the game now exits and restarts via Steam.
+  - Fixed Steam leaderboards not refreshing post-run.
+- Fixed couch co-op cutscene camera and particle issues.
+- Improved creature-revival triggers.
+- Addressed error when picking up collectables.
+- Addressed errors during game over screen.
+- Addressed further weapon-related errors.
+
+---
+
 ## [Version 0.1.2](https://github.com/ChrisNZL/Tallowmere2/milestone/25) – 17 March, 2020
 
 ### FIXES
