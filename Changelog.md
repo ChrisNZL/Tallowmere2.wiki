@@ -1,5 +1,38 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.3a](https://github.com/ChrisNZL/Tallowmere2/milestone/27) – 28 April, 2020
+
+### STEAM
+
+**NOTE:** This patch improves how data is handled with [Steam](https://store.steampowered.com/), but previous saved games and local high scores might be lost.
+
+**Startup:**
+- Increased initialization timeout from 3 seconds to 10 seconds.
+- Improved logging regarding initialization and file paths.
+- If Steam initialization fails, the game now displays an error message and prompts to quit.
+
+**Steam Cloud:**
+- Added Steam Cloud status to title screen.
+- If Steam Cloud is disabled, added messages when clicking Play or viewing High Scores saying data might not be synced.
+
+**Achievements:**
+- When viewing achievements, added warning if achievement data has not been received from Steam.
+
+**Internal:**
+- Updated [Steamworks.NET](https://github.com/rlabrecque/Steamworks.NET) and [Steamworks SDK](https://partner.steamgames.com/doc/sdk) to 1.48.
+
+### GENERAL FIXES
+
+**Couch Co-op:**
+- Fixed HUD UI scaling, padding, and position issues.
+- Fixed version info overlapping HUDs.
+
+**Menus:** Fixed processing input if Alert Box is showing.
+
+**UI:** Fixed chat prompt showing during single-player and couch co-op.
+
+---
+
 ## [Version 0.1.3](https://github.com/ChrisNZL/Tallowmere2/milestone/26) – 20 April, 2020
 
 ### ONLINE CO-OP
