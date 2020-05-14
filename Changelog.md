@@ -1,5 +1,17 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.3b](https://github.com/ChrisNZL/Tallowmere2/milestone/28) – 15 May, 2020
+
+### LANGUAGES
+- Added Simplified Chinese (简体中文).
+- Game now attempts to automatically match system language upon first launch.
+
+### FIXES
+- Fixed couch co-op poison UI overlay issue.
+- Fixed kittens spawning souls.
+
+---
+
 ## [Version 0.1.3a](https://github.com/ChrisNZL/Tallowmere2/milestone/27) – 28 April, 2020
 
 ### STEAM
