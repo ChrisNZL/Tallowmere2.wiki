@@ -1,5 +1,26 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.3c](https://github.com/ChrisNZL/Tallowmere2/milestone/29) – 19 May, 2020
+
+### FIXES & IMPROVEMENTS
+
+**Languages:** Updated Simplified Chinese strings.
+
+**Potions:** Fixed a died-while-drinking error.
+
+**Projectiles:**
+- Fixed a boomerang null ref issue.
+- Fixed collisions occurring before rooms had fully loaded.
+- Fixed frame rate issues in large rooms.
+
+**Saved Games:** Improved write speed.
+
+**Startup:** Fixed a crash regarding unexpected screen aspect ratios.
+
+**You Have Died:** Addressed null ref errors.
+
+---
+
 ## [Version 0.1.3b](https://github.com/ChrisNZL/Tallowmere2/milestone/28) – 15 May, 2020
 
 ### LANGUAGES
