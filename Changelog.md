@@ -1,5 +1,13 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.4](https://github.com/ChrisNZL/Tallowmere2/milestone/31) – 29 May, 2020
+
+### ONLINE CO-OP
+
+**Stone of Diashan:** Fixed keys not dropping from enemies.
+
+---
+
 ## [Version 0.1.3c](https://github.com/ChrisNZL/Tallowmere2/milestone/29) – 19 May, 2020
 
 ### FIXES & IMPROVEMENTS
