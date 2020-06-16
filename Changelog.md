@@ -1,5 +1,44 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.4a](https://github.com/ChrisNZL/Tallowmere2/milestone/32) – 16 June, 2020
+
+### CO-OP CHANGES
+
+- **Collisions:**
+  - Player creatures no longer collide with each other.
+  - Player shields no longer collide with player creatures.
+
+- **Lightning Orb:**
+  - Friendly bolts now go through friendly players if the player's shield is lowered.
+  - If a shield is raised, the bolt will collide with the shield; friendly-fire occurs if the player is facing away from the bolt.
+
+- **Melee Weapons:**
+  - Player melee attacks no longer hit player creatures.
+
+- **Projectiles:**
+  - Player projectiles now go through player creatures.
+  - Projectiles still collide with raised shields.
+  - Projectiles can still hurt their parent player.
+  - Grenade explosions can still hurt friendly players.
+
+### OTHER IMPROVEMENTS
+
+- **Steam:** Improved startup checks.
+
+- **Simplified Chinese:** Implemented new logo.
+
+- **Weapon Rack:** Added sound effect when changing weapons.
+
+- **Fixes:**
+  - Fixed a creature instantiation fall-over error.
+  - Fixed certain controllers not being detected.
+
+### INTERNAL
+
+- **[InControl](http://www.gallantgames.com/pages/incontrol-introduction):** Updated to 1.8.2.
+
+---
+
 ## [Version 0.1.4](https://github.com/ChrisNZL/Tallowmere2/milestone/31) – 29 May, 2020
 
 ### ONLINE CO-OP
