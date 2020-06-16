@@ -23,7 +23,7 @@
 
 ### OTHER IMPROVEMENTS
 
-- **Steam:** Improved startup checks.
+- **[Steam](https://store.steampowered.com/app/655740/Tallowmere_2_Curse_of_the_Kittens/):** Improved startup checks.
 
 - **Simplified Chinese:** Implemented new logo.
 
