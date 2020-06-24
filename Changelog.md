@@ -1,5 +1,19 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.4b](https://github.com/ChrisNZL/Tallowmere2/milestone/33) – 24 June, 2020
+
+### FIXES
+
+**Elemental Balls:**
+- Fixed projectiles not damaging parent creature.
+
+**Other:**
+- Addressed home room cutscene errors.
+- Fixed damage-related errors.
+- Fixed melee weapon distance errors.
+
+---
+
 ## [Version 0.1.4a](https://github.com/ChrisNZL/Tallowmere2/milestone/32) – 16 June, 2020
 
 ### CO-OP CHANGES
