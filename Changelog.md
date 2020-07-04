@@ -5,7 +5,7 @@
 ### LANGUAGES
 
 - **Translations:** Added support for [downloading translations via Google Sheets](https://github.com/ChrisNZL/Tallowmere2/wiki/Translations:-Testing-via-Google-Sheets).
-- **Russian:** Added the Noto Sans font.
+- **Russian:** Added the [Noto Sans font](https://fonts.google.com/specimen/Noto+Sans?subset=cyrillic#glyphs).
 
 ### FIXES
 
