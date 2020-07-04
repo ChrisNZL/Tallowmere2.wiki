@@ -4,7 +4,7 @@
 
 ### LANGUAGES
 
-- **Translations:** Added support for downloading translations via Google Sheets. [Instructions here](https://github.com/ChrisNZL/Tallowmere2/wiki/Translations:-Testing-via-Google-Sheets).
+- **Translations:** Added support for [downloading translations via Google Sheets](https://github.com/ChrisNZL/Tallowmere2/wiki/Translations:-Testing-via-Google-Sheets).
 - **Russian:** Added the Noto Sans font.
 
 ### FIXES
