@@ -47,8 +47,11 @@ Alternatively, you can add the required arguments as "Launch Options" via the St
 2. Right-click _Tallowmere 2_ → <kbd>Properties</kbd> → <kbd>General</kbd> tab → <kbd>Set Launch Options</kbd> button.
 3. Next, you need to enter the three [required arguments](#required-arguments).
    - Example text to enter:
-     - `-LanguageToDownload Russian -LanguageToDownload_GoogleSheetID XXxxXXxxXXxx -LanguageToDownload_GoogleSheetsApiKey YYyyYYyyYYyy`
-     - ![Steam Launch Options example](https://i.imgur.com/1RvQEdW.png)
+
+```
+-LanguageToDownload Russian -LanguageToDownload_GoogleSheetID XXxxXXxxXXxx -LanguageToDownload_GoogleSheetsApiKey YYyyYYyyYYyy
+```
+![Steam Launch Options example](https://i.imgur.com/1RvQEdW.png)
 
 ## Launching and testing
 
