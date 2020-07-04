@@ -5,6 +5,8 @@ Requirements:
 - a Google Sheet API key, and
 - a copy of [_Tallowmere 2_](https://store.steampowered.com/app/655740/Tallowmere_2_Curse_of_the_Kittens/).
 
+---
+
 # How to test
 
 To test a translation, you need to let the game know which language you're translating to, what the sheet ID of your Google Sheet is, and what your Google API Key is.
@@ -53,7 +55,9 @@ Alternatively, you can add the required arguments as "Launch Options" via the St
 ```
 ![Steam Launch Options example](https://i.imgur.com/1RvQEdW.png)
 
-## Launching and testing
+---
+
+# Launching and testing
 
 Once the required arguments are in place, launch the game.
 
