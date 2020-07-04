@@ -1,5 +1,21 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.4c](https://github.com/ChrisNZL/Tallowmere2/milestone/34) – 4 July, 2020
+
+### LANGUAGES
+
+- **Translations:** Added support for downloading translations via Google Sheets. [Instructions here](https://github.com/ChrisNZL/Tallowmere2/wiki/Translations:-Testing-via-Google-Sheets).
+- **Russian:** Added the Noto Sans font.
+
+### FIXES
+
+- **Combat:** Fixed errors when slaying creatures.
+- **Katana:** Fixed teleport errors.
+- **Keys:** Addressed keys not dropping sometimes. If a key does not drop in a room, please submit a bug report.
+- **Menus:** Fixed error when toggling controller rumble.
+
+---
+
 ## [Version 0.1.4b](https://github.com/ChrisNZL/Tallowmere2/milestone/33) – 24 June, 2020
 
 ### FIXES
