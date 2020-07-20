@@ -1,6 +1,14 @@
 ⚠ **WARNING:** Potential spoilers below.
 
-## [Version 0.1.5](https://github.com/ChrisNZL/Tallowmere2/milestone/35) – 19 July, 2020
+## [Version 0.1.5a](https://github.com/ChrisNZL/Tallowmere2/milestone/36) – 20 July, 2020
+
+### FIXES
+
+- Fixed an error when returning to title screen.
+
+---
+
+## [Version 0.1.5](https://github.com/ChrisNZL/Tallowmere2/milestone/35) – 20 July, 2020
 
 ### GAMEPLAY FIXES
 
