@@ -70,3 +70,20 @@ You should then be able to select the language from the in-game Options menu:
 ![Options > Language tab](https://i.imgur.com/LC3ToRx.png)
 
 To see if there are any warnings or errors, press <kbd>F2</kbd> to show the Debug Log.
+
+---
+
+# Errors & Known Issues
+
+## v0.1.5a – Unable to find INI file / list.Count mismatch
+
+**Symptoms:**
+- When starting the game, it says it's downloading the language, but then says it can't find the language's INI file.
+- Opening the Debug Log by pressing <kbd>F2</kbd> shows an error message:
+```
+LanguageImporter.ImportNonEnglishStringsFromGoogleSheets: ERROR: list.Count mismatch.
+```
+
+**Problem:** Your spreadsheet probably has some blank lines at the end of Column C.
+
+**Solution:** Make sure the last cell in Column C is not blank; just enter a `.` into the cell.
