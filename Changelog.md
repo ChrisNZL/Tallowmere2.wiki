@@ -2,6 +2,8 @@
 
 ## [Version 0.1.6](https://github.com/ChrisNZL/Tallowmere2/milestone/37) – 15 August, 2020
 
+_This patch contains fixes and improvements._
+
 ### COUCH CO-OP
 
 - **Camera:** Fixed camera moving weirdly upon death.
