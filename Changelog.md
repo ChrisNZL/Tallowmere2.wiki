@@ -1,5 +1,83 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.6](https://github.com/ChrisNZL/Tallowmere2/milestone/37) – 14 August, 2020
+
+### COUCH CO-OP
+
+- **Camera:** Fixed camera moving weirdly upon death.
+
+- **Demon Statues:** Fixed mystery rewards being rolled the same for all players.
+
+- **File System:** Fixed errors when trying to delete saved games.
+
+- **UI:** Player name labels are now hidden when final player has died.
+
+
+### ONLINE CO-OP
+
+- **Attributes:** Fixed offerings and curses not being reset when restarting a dungeon.
+
+- **Connection Handshaking:** Fixed an error.
+
+- **Debuffs:**
+  - Improved syncing.
+  - Fixed an error when trying to apply a debuff to a dead creature.
+
+- **Demon Statues:** Fixed bonus rewards not being granted.
+
+- **Keys:**
+  - Fixed home room key being removed if held by a player that disconnects.
+  - Fixed sync issues with keys being thrown and picked-up too quickly.
+
+- **Menus:** _Join_ button now says _Rejoin_ when appropriate.
+
+- **Merchant:**
+  - Improved handling of transactions, timeouts, and errors.
+  - Fixed menu item selection resetting after every transaction.
+
+- **Room Transitions:**
+  - Fixed creature position issues when loading existing rooms, especially when disconnecting and rejoining.
+  - Fixed key-related errors when loading existing rooms.
+
+- **Shields:** Fixed sync issues regarding shield-raising and weapon-swapping.
+
+- **Tallowmere's Keep:**
+  - Fixed kitten shelves not syncing properly.
+  - Addressed an issue when opening the home room door.
+
+- **Zaeries:** Improved AI syncing.
+
+
+### OTHER
+
+- **AI:**
+  - Fixed enemies targeting fallen players.
+  - Fixed enemies targeting kittens.
+
+- **Co-op:** Fixed players being able to collide with each other after using a waypoint.
+
+- **Cutscenes:** Fixed the Skip button being spammable.
+
+- **Feedback Form:** Increased character limit from 300 to 400.
+
+- **Menus:**
+  - Fixed an error when changing tabs with controllers.
+  - Fixed being able to execute actions while the menu is sliding in.
+  - Fixed soft lock when dying with inventory open.
+  - Fixed tab-switching via keyboard numbers always triggering menu repaints.
+
+- **Merchant:** Fixed a potion-buying error if player's potion quantity was zero.
+
+- **Room Generator:** Fixed an error.
+
+- **Weapons:** Fixed errors with Bows, Scythes, and Stun Bombs.
+
+- **macOS:**
+  - Improved PlayStation 4 controller support.
+  - Improved Xbox One S controller support – though LT, RT, and D-Pad still have issues.
+
+---
+
 ## [Version 0.1.5a](https://github.com/ChrisNZL/Tallowmere2/milestone/36) – 20 July, 2020
 
 ### FIXES
