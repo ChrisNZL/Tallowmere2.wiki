@@ -8,8 +8,6 @@ _This patch contains fixes and improvements._
 
 - **Camera:** Fixed camera moving weirdly upon death.
 
-- **Demon Statues:** Fixed mystery rewards being rolled the same for all players.
-
 - **File System:** Fixed errors when trying to delete saved games.
 
 - **UI:** Player name labels are now hidden when final player has died.
@@ -56,7 +54,9 @@ _This patch contains fixes and improvements._
   - Fixed enemies targeting fallen players.
   - Fixed enemies targeting kittens.
 
-- **Co-op:** Fixed players being able to collide with each other after using a waypoint.
+- **Co-op:**
+  - Fixed Demon Statue mystery rewards being rolled the same for all players.
+  - Fixed players being able to collide with each other after using a waypoint.
 
 - **Cutscenes:** Fixed the Skip button being spammable.
 
