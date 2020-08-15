@@ -1,5 +1,13 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## Version 0.1.6a – 15 August, 2020
+
+### FIXES
+
+- **Single-player & Couch Co-op:** Fixed an error when using shields with the Weapon Selector active.
+
+---
+
 ## [Version 0.1.6](https://github.com/ChrisNZL/Tallowmere2/milestone/37) – 15 August, 2020
 
 _This patch contains fixes and improvements._
