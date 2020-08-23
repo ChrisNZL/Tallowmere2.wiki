@@ -1,5 +1,16 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## Version 0.1.7 – 23 August, 2020
+
+### ONLINE CO-OP
+- Fixed an occasional error when trying to create a new game.
+
+### KEYS
+- Further fixes to address rare issue of keys not spawning when killing an enemy in single-player and couch co-op.
+- If a key has not spawned in a room, please submit a Bug Report via the in-game <kbd>Feedback</kbd> button.
+
+---
+
 ## Version 0.1.6a – 15 August, 2020
 
 ### FIXES
