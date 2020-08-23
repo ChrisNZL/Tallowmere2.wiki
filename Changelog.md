@@ -1,6 +1,6 @@
 ⚠ **WARNING:** Potential spoilers below.
 
-## Version 0.1.7 – 23 August, 2020
+## [Version 0.1.7](https://github.com/ChrisNZL/Tallowmere2/milestone/38) – 23 August, 2020
 
 ### ONLINE CO-OP
 - Fixed an occasional error when trying to create a new game.
