@@ -198,3 +198,42 @@ Install the package by going:
 ![Unity Android Logcat example](https://i.imgur.com/8v5Ehij.png)
 
 I recommend filtering to only show your app, and only use the `Unity` tag.
+
+---
+
+# Building an Android App Bundle (AAB) for Google Play
+
+As _Tallowmere 2_'s regular Android APK build size exceeds Google Play's 150 MB threshold, we need to build the game as an AAB.
+
+As we are using [Easy Mobile Pro](https://assetstore.unity.com/packages/tools/integration/easy-mobile-pro-75476) for Google Play cloud saves, achievements, and leaderboards, some fun things need to be included in the Unity project:
+
+- [Google Play Asset Delivery](https://github.com/google/play-unity-plugins)
+
+  - Easy Mobile Pro comes with an _External Dependency Manager for Unity_ (namespace: `com.google.external-dependency-manager`), which appears to add many Google packages available within Unity's Package Manager.
+ 
+## Gotchas
+
+Either Easy Mobile Pro or the External Dependency Manager adds a `com.google.android.play.core-1.8.0.aar` file within the Unity project's `Assets/Plugins/Android` directory.
+
+However, the Google Play Asset Delivery package also includes its own `playcore.aar` file.
+
+As such, when trying to build an Android App Bundle, the compiler fails because various `com.google.android.play.core` modules/classes are duplicated because these two core `.aar` files are trying to both be included in the final build.
+
+**Solution:** In Unity's Project tab, inspect `Assets/Plugins/Android/com.google.android.play.core-1.8.0` and deselect the **Android** checkbox in the Inspector tab.
+
+## Utilising Unity's AssetBundles
+
+Part of this whole APK/AAB file-size workaround is to ensure the main installable APK file Google Play distributes is less than 150 MB, and then extra files can be loaded post-install (even though they will be delivered at runtime during the initial download from Google Play Store).
+
+As of _Tallowmere 2_ v0.1.7, the game is built with three Unity scenes:
+1. `LoadingScene.unity` (< 1 MB)
+2. `MusicDatabase.unity` (~47 MB)
+3. `MainScene.unity` (~58 MB)
+
+For Windows, macOS, Linux, and iOS builds, we can get away with compressing the scenes into one large file, but this doesn't work for the Android Google Play file-size threshold.
+
+To build the AAB file satisfactorily:
+- We use the Google Play Asset Delivery package to tell Unity to build the game with `LoadingScene.unity` as the only scene, and 
+- We tag the `MusicDatabase.unity` and `MainScene.unity` scene files as individual AssetBundles (Unity's Asset Bundle Browser package comes in handy here).
+
+Then, at runtime when the game is launched, a script within the LoadingScene uses [Google.Play.AssetDelivery.PlayAssetDelivery](https://developer.android.com/reference/unity/class/Google/Play/AssetDelivery/PlayAssetDelivery) methods to load the two scene AssetBundles from disk.
