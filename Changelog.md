@@ -1,5 +1,45 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.7a](https://github.com/ChrisNZL/Tallowmere2/milestone/39) – 4 October, 2020
+
+### FIXES
+
+- **Grenades:** Fixed an error when throwing a grenade.
+
+- **Lightning Orb:** Fixed an error when casting.
+
+- **Load Tab:** Fixed savefiles appearing outdated after saving a game.
+
+- **Menu Filters:** Fixed caching issues.
+
+- **Text:** Fixed various overlapping issues with the Menus and Weapon Rack.
+
+### CONTROLLERS
+
+- **InControl Native:**
+  - Fixed crash for controllers declaring a large number of buttons.
+
+- **macOS:**
+  - Added Apple Silicon support.
+  - Added support for SteelSeries Nimbus Plus.
+  - Fixed MFi controller pause button not working.
+  - Fixed non-MFi controllers not detecting attach/detach events.
+
+### MOBILE
+
+- **Android & iOS:**
+  - Lots of cloud save, achievement, and leaderboard work.
+
+- **Android:**
+  - Fixed touch input not working if an Android Screen Overlay was present.
+  - Updated target API to **API level 29 (Android 10)**.
+
+### INTERNAL
+
+- **InControl:** Updated to v1.8.3.
+
+---
+
 ## [Version 0.1.7](https://github.com/ChrisNZL/Tallowmere2/milestone/38) – 23 August, 2020
 
 ### ONLINE CO-OP
