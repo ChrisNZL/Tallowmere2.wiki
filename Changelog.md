@@ -1,5 +1,17 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.7b](https://github.com/ChrisNZL/Tallowmere2/milestone/40) – 6 October, 2020
+
+### FIXES
+
+- **Keys:** Finally fixed the issue where keys would sometimes not seem to spawn.
+
+Underlying issue was a child component was tagged incorrectly. On the chance a key would spawn on the same frame as a physics update, and if the player was close enough, the game would consume the key like it was picking up a coin or heart.
+
+Thanks for the reports that were submitted to help resolve this issue.
+
+---
+
 ## [Version 0.1.7a](https://github.com/ChrisNZL/Tallowmere2/milestone/39) – 4 October, 2020
 
 ### FIXES
