@@ -1,9 +1,12 @@
 _Tallowmere 2_ version 0.1.4c adds support for testing translations via [Google Sheets](https://www.google.com/sheets/about/).
 
-Requirements:
+**Requirements:**
 - a Google Sheet copy of [Tallowmere 2 - Language Strings - Master Spreadsheet](https://docs.google.com/spreadsheets/d/14_TdN1Tyj0ANpT61uqOcqN5O-qkYIbj8AdGQuWpPuRo/edit?usp=sharing) (**⚠ warning:** spreadsheet may contain spoilers),
 - a Google Sheet API key, and
 - a copy of [_Tallowmere 2_](https://store.steampowered.com/app/655740/Tallowmere_2_Curse_of_the_Kittens/).
+
+**Note:**
+- After creating a copy of the spreadsheet, ensure the sheet's sharing permissions are set to **Anyone with the link (Viewer)**, so your game client can download the sheet when testing.
 
 ---
 
