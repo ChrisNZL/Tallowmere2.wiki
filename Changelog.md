@@ -1,5 +1,55 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.8](https://github.com/ChrisNZL/Tallowmere2/milestone/41) – 7 November, 2020
+
+### LANGUAGES
+
+- **Added language:**
+
+  - **`Portuguese - Brazil`**: translated by [Ewerton E. de Souza](https://ewerton.com.br/).
+
+### FIXES & IMPROVEMENTS
+
+- **Controllers:**
+  - _InControl Legacy_ is now the default controller input module on [Windows](https://www.microsoft.com/windows/). Previously, was _InControl Native_.
+
+- **Engine:**
+  - Updated [Unity](https://unity.com/) to 2019.4.9f1.
+
+- **Menus:**
+  - Load Tab is no longer selected after death if no savefiles exist.
+  - Fixed controller categories not having appropriate back-navigation flow during Couch Co-op.
+  - Updated target frame rate options (changed `140` to `144`).
+  - Fixed certain text on the Language tab not updating when changing language.
+  - Fixed errors when changing input options during Couch Co-op.
+  - Fixed gold text spacing issues with Simplified Chinese.
+
+- **Online Co-op:**
+  - Various client-server communication enhancements.
+
+- **Projectiles:**
+  - Fixed a Multishot error.
+  - Fixed a death-related error.
+  - Fixed animations not updating during room transitions.
+  - Fixed animations not updating smoothly if frame rate was higher than 100 FPS.
+
+- **Screen Shake:**
+  - Fixed certain camera events not respecting chosen options.
+
+- **Sound:**
+  - Low health beeps no longer occur during intermissions.
+
+- **Startup:**
+  - Command-line arguments are now logged.
+  - Improved error handling when testing translations.
+  - Improved performance.
+
+- **Steam:**
+  - Improved error handling if unable to render a user's avatar.
+
+
+---
+
 ## [Version 0.1.7b](https://github.com/ChrisNZL/Tallowmere2/milestone/40) – 6 October, 2020
 
 ### FIXES
