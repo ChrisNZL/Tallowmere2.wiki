@@ -76,6 +76,25 @@ To see if there are any warnings or errors, press <kbd>F2</kbd> to show the Debu
 
 ---
 
+# Tips & Tricks
+
+## If a string needs to start with `+`
+
+If a cell is not getting parsed as a string properly (eg the Google Sheet gives warnings about the formula being incorrect), you can try wrapping your string as an equation.
+
+For example, if you have a string that starts with `+`:
+
+```
++1 Luck
+```
+
+Try changing the entry to:
+```
+="+1 Luck"
+```
+
+---
+
 # Errors & Known Issues
 
 ## v0.1.5a – Unable to find INI file / list.Count mismatch
