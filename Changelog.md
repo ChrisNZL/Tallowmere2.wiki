@@ -1,5 +1,26 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.1.8a](https://github.com/ChrisNZL/Tallowmere2/milestone/42) – 19 November, 2020
+
+### LANGUAGES
+
+- **Added German / Deutsch:**
+   - _Translated by:_
+      - Bysttro
+      - Icy
+      - sePL80
+      - Spiffosi
+
+### FIXES
+
+- **Dev Bar:**
+   - Fixed errors when searching for commands.
+
+- **High Scores:**
+   - Fixed an error where text would not be rendered.
+
+---
+
 ## [Version 0.1.8](https://github.com/ChrisNZL/Tallowmere2/milestone/41) – 7 November, 2020
 
 ### LANGUAGES
