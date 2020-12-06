@@ -1,5 +1,47 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.2.0](https://github.com/ChrisNZL/Tallowmere2/milestone/43) – 4 December, 2020
+
+### EARLY ACCESS LAUNCH
+
+> Welcome to Tallowmere 2 Early Access.
+>
+> This is a significant milestone for Lady Tallowmere and her dungeons.
+>
+> May your runs be bountiful and (hopefully) bug-free.
+>
+> Enjoy!
+
+
+### LANGUAGES
+
+- **Added:**
+   - **Finnish (Suomi)** – translated by Tomi Turkki.
+   - **French (Français)** – translated by Christophe Braguy.
+
+- **Fixes:**
+   - Various UI improvements for formatting and sizes with different languages.
+
+### STEAM LEADERBOARDS
+
+- As this version is deemed a significant milestone, a new tier of leaderboards for v0.2.x has been created on the Steam Leaderboards.
+
+### STATISTICS
+
+- **Server Statistics:**
+   - For Online Co-op games, game servers now record anonymous statistics, such as player counts, number of games created, and highest room numbers reached.
+
+
+- **Offline Statistics:**
+   - For Single-player and Couch Co-op games, your game client may send anonymous statistics to the developer if `Share Statistics` is enabled to help improve the game.
+   - `Share Statistics` is enabled by default, but can be toggled via Options > Advanced.
+
+Statistics will be visible on tallowmere2.com soon.
+
+For additional details, please visit [tallowmere2.com/privacy-policy](https://tallowmere2.com/privacy-policy/)
+
+---
+
 ## [Version 0.1.8a](https://github.com/ChrisNZL/Tallowmere2/milestone/42) – 19 November, 2020
 
 ### LANGUAGES
