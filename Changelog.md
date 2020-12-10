@@ -1,5 +1,39 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.2.1](https://github.com/ChrisNZL/Tallowmere2/milestone/44) – 10 December, 2020
+
+### ONLINE CO-OP STABILITY IMPROVEMENTS
+
+**Game Persistence:**
+
+- Dungeons in progress (eg party has entered Room 1 or higher) now persist for 10 minutes if all clients happen to disconnect, rather than being destroyed instantly. This allows players to rejoin the game.
+
+**Captains & AI:**
+
+- If a captain disconnects mid-run, a new captain is now chosen, and creature AI should start working again.
+
+**Room Transitions:**
+
+- Room-transition flow is now more robust (eg when entering a corridor or using a waypoint), which should fix the issue of players sometimes loading into a wrong room.
+
+- Fixed menus not sliding down when a room transition occurs.
+
+**Reconnection Improvements:**
+
+- Fixed issues where players were unable to rejoin the game they were in.
+
+- If you happen to disconnect, finding your previous game on the Join tab should now have its green button say "Rejoin" rather than being disabled.
+
+- Fixed being unable to rejoin a game if a password was entered incorrectly on the first attempt.
+
+- Fixed issues where players were unable to interact with parts of the game after reconnecting (eg couldn't chat, couldn't open doors, couldn't hold keys, etc).
+
+**Magic Mirror:**
+
+- Fixed an error when using the Magic Mirror while holding a key.
+
+---
+
 ## [Version 0.2.0](https://github.com/ChrisNZL/Tallowmere2/milestone/43) – 4 December, 2020
 
 ### EARLY ACCESS LAUNCH
