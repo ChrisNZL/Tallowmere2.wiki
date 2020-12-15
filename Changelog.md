@@ -1,5 +1,45 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## Version 0.2.1b – 15 December, 2020
+
+- **Startup Fix:**
+
+  - Fixed an issue where a repeating warning message regarding pending score submissions could trigger a catastrophic Meowzers error.
+
+---
+
+## [Version 0.2.1a](https://github.com/ChrisNZL/Tallowmere2/milestone/45) – 15 December, 2020
+
+### STEAM LEADERBOARDS
+
+- **Online Co-op:**
+
+  - When playing Online Co-op, Steam leaderboard scores are now submitted when entering a room for the first time, rather than upon death.
+
+- **Submission Improvements:**
+
+  - Leaderboard submissions are now cached to disk and queued, and only removed from the cache upon successful submission.
+
+  - If a score is unable to be uploaded due to network issues, the pending score will attempt to be uploaded again periodically.
+
+  - If a score submission is pending, you can safely exit _Tallowmere 2_ – the score will attempt to be uploaded next time the game starts.
+
+### OTHER FIXES
+
+- **Health Bars:**
+
+  - Fixed large numbers not being formatted properly.
+
+- **Languages:**
+
+  - Various translation improvements.
+
+- **File System:**
+
+  - IO exceptions are now handled more gracefully.
+
+---
+
 ## [Version 0.2.1](https://github.com/ChrisNZL/Tallowmere2/milestone/44) – 10 December, 2020
 
 ### ONLINE CO-OP STABILITY IMPROVEMENTS
