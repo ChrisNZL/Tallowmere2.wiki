@@ -1,5 +1,62 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## Version 0.2.2 – 24 December, 2020
+
+### SEASON'S GREETINGS
+
+- It's snowing...?!
+
+![A kitten Christmas.](https://www.tallowmere2.com/Images/2020-12/t2_xmas_smaller.gif)
+
+### LOOTING
+
+- Added new option: **Auto-equip Loot**. Enabled by default. Toggleable under <kbd>Options</kbd> > <kbd>Advanced</kbd>.
+
+### CO-OP
+
+- Fixed revive triggers sometimes remaining interactable after reviving a player.
+- Fixed revival UI sometimes appearing rotated incorrectly.
+
+### COUCH CO-OP
+
+- Fixed issue where mousewheel scrolling would change weapons for all players.
+- Fixed UI errors when assigning controllers with French set as the language.
+
+### ONLINE CO-OP
+
+- Health is now synced more robustly, which should resolve fallen-state revival issues.
+- Room-transition syncing is now more robust, which should resolve corridor, waypoint, and player-position issues.
+- To assist with debugging, games are now assigned a five-character ID code, and servers now create separate logs for each game.
+- Game info now shows server name, and is more legible on the pause menu.
+- Improved handling of merchant and treasure chest transactions.
+- Improved handling of unknown network messages.
+- Fixed HUD-related errors.
+- Fixed certain network actions not working correctly after reviving a player.
+- Fixed server name being displayed in place of game name in some cases.
+
+### PHYSICS
+
+- Waypoint ledges are now smoother.
+- Greatly improved the position-solver. Creatures, keys, and gold should no longer get stuck outside the bounds of the room, nor stuck between blocks.
+- To assist with investigating transactional errors, Unity's `Physics 2D > Use Multithreading` setting has been disabled for this version.
+
+### UI
+
+- Fixed HUD sometimes not appearing after cutscenes and room transitions.
+- Fixed interactable tooltip widths sometimes not updating.
+- Version info is now visible during transitions, rather than fading out temporarily.
+
+### LINUX
+
+- Improved detection of PlayStation 4 and Xbox 360 controllers.
+
+### OTHER FIXES
+
+- Fixed player creature attack states and movement states persisting incorrectly after being revived.
+- Fixed various errors with Boomerangs, Flails, Scythes, Elemental Staffs, kitten throats, and the Stone of Diashan.
+
+---
+
 ## Version 0.2.1b – 15 December, 2020
 
 - **Startup Fix:**
