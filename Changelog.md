@@ -10,7 +10,9 @@
 
 ### LOOTING
 
-- Added new option: **Auto-equip Loot**. Enabled by default. Toggleable under <kbd>Options</kbd> > <kbd>Advanced</kbd>.
+- Added new option: **Auto-equip Loot**.
+   - Enabled by default.
+   - Toggleable under <kbd>Options</kbd> > <kbd>Advanced</kbd>.
 
 ### CO-OP
 
