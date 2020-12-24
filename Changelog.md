@@ -1,6 +1,6 @@
 ⚠ **WARNING:** Potential spoilers below.
 
-## Version 0.2.2 – 24 December, 2020
+## [Version 0.2.2](https://github.com/ChrisNZL/Tallowmere2/milestone/46) – 24 December, 2020
 
 ### SEASON'S GREETINGS
 
