@@ -1,4 +1,4 @@
-_Tallowmere 2_ version 0.1.4c adds support for testing translations via [Google Sheets](https://www.google.com/sheets/about/).
+_Tallowmere 2_ supports translation testing via [Google Sheets](https://www.google.com/sheets/about/).
 
 **Requirements:**
 - a Google Sheet copy of [Tallowmere 2 - Language Strings - Master Spreadsheet](https://docs.google.com/spreadsheets/d/14_TdN1Tyj0ANpT61uqOcqN5O-qkYIbj8AdGQuWpPuRo/edit?usp=sharing) (**⚠ warning:** spreadsheet may contain spoilers),
@@ -97,7 +97,7 @@ Try changing the entry to:
 
 # Errors & Known Issues
 
-## v0.1.5a – Unable to find INI file / list.Count mismatch
+## Unable to find INI file / list.Count mismatch
 
 **Symptoms:**
 - When starting the game, it says it's downloading the language, but then says it can't find the language's INI file.
