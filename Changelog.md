@@ -1,5 +1,13 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## Version 0.2.6a – 26 March, 2021
+
+### SIMPLIFIED CHINESE
+
+- Translation fixes.
+
+---
+
 ## [Version 0.2.6](https://github.com/ChrisNZL/Tallowmere2/milestone/52) – 24 March, 2021
 
 ### NEW OPTION
