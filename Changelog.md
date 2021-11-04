@@ -1,5 +1,49 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.2.10](https://github.com/ChrisNZL/Tallowmere2/milestone/57) – 2 November, 2021
+
+### ENEMY HEALTH REGEN
+Health-per-tick calculations have been adjusted; regen amounts are now based on a creature's regular max health value.
+
+The following factors no longer amplify health regen amounts:
+- Tanky Monsters room modifier
+- Elite health multiplier
+- Total number of players
+
+In short, rooms with the **Healthy Monsters** modifier should feel more reasonable now.
+
+### OTHER FIXES & IMPROVEMENTS
+
+- **ONLINE CO-OP**
+  - Deployed a new server in Mexico City, Mexico.
+  - Fixed an error after a party had died in a corridor, where clients would ask the server to generate and load a new room rather than resetting to the home room.
+  - Party deaths and room-generation messages are now more robust.
+
+- **INTERNAL**
+  - Structural changes have been made for upcoming Rulesets. Internally, v0.2 has been converted to a Ruleset with over 200 gameplay properties tweakable. Testing for v0.3 is underway.
+
+- **DEMON STATUES**
+  - Fixed an issue where pending unique Mystery Rewards could be rolled more than once.
+
+- **ELITES**
+  - Canisters no longer drop. Canisters will drop again later when implemented fully.
+  - Improved healthbar positions.
+
+- **JOURNAL**
+  - Fixed an issue where the "Souls Collected" value was incorrect.
+
+- **KANGAROO BROTH**
+  - Fixed an issue with incorrect flavour text.
+
+- **SIMPLIFIED CHINESE**
+  - Updated publisher logo on intro sequence.
+  - Updated game logo on pause menu.
+
+- **SPEEDY KITTEN**
+  - Fixed an issue where the kitten would not waddle.
+
+---
+
 ## [Version 0.2.9](https://github.com/ChrisNZL/Tallowmere2/milestone/55) – 23 September, 2021
 
 ### LANGUAGE ADDED
