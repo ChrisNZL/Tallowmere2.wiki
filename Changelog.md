@@ -1,5 +1,17 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.2.10a](https://github.com/ChrisNZL/Tallowmere2/milestone/58) – 7 November, 2021
+
+_This patch is compatible with 0.2.10 game servers._
+
+### FIXES & IMPROVEMENTS
+
+- **Enemies:** Fixed an issue where Zaeries sometimes wouldn't die.
+
+- **Audio:** Improved FMOD error detection.
+
+---
+
 ## [Version 0.2.10](https://github.com/ChrisNZL/Tallowmere2/milestone/57) – 2 November, 2021
 
 ### ENEMY HEALTH REGEN
