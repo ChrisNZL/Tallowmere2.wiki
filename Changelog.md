@@ -1,5 +1,14 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.2.11](https://github.com/ChrisNZL/Tallowmere2/milestone/59) – 19 November, 2021
+
+### ONLINE CO-OP FIXES
+- Fixed a bug where closed doors did not sync on game clients, wherein players could accidentally enter rooms that had been emptied.
+
+- When loading an online saved game, if players were stuck in an emptied room, players will be returned to the home room. The home room's waypoint should let you get back to the room you previously warped from.
+
+---
+
 ## [Version 0.2.10a](https://github.com/ChrisNZL/Tallowmere2/milestone/58) – 7 November, 2021
 
 _This patch is compatible with 0.2.10 game servers._
