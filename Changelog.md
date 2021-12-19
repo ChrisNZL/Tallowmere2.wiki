@@ -1,5 +1,167 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3](https://github.com/ChrisNZL/Tallowmere2/milestone/30) – 19 December, 2021
+
+### WELCOME TO RULESET 0.3
+
+> Number adjustments. Elite chests. New shields. Many fixes.
+
+Many of the dungeon's health and damage numbers have been tweaked. Things should feel more fair, and you might even feel overpowered at times! Lady Tallowmere hopes these changes makes your dungeon experience more pleasant. Still, please remember to keep your shield raised to avoid dying.
+
+New dungeons now use Ruleset 0.3.
+
+### GAMEPLAY
+- Algorithms for enemies and traps growing stronger have been adjusted. Enemies and traps should feel more reasonable than Version 0.2.
+Loot rarities and item tiers are now more random as you progress through the dungeon, rather than being guaranteed.
+
+- Enemy stat calculations no longer expect the player to have a minimum item rarities nor item tiers. As such, any fancy loot you find should keep you above the enemy scale in most circumstances. However, don't let your guard down...
+
+### TREASURE CHESTS
+**RARITY COLOURS:**
+
+- Treasure chests now have a coloured indicator, signifying the rarity held within.
+
+**ELITE CHESTS:**
+
+- Elite enemies now guard extra treasure chests most of the time.
+- Elite chests become unlocked when the elite is defeated.
+- Elite chests contain a minimum 3-star rarity.
+
+### DEMON STATUES
+**BASIC REWARDS:**
+
+A new Basic Reward has been added: **Health & Strength**
+- Offers a small amount of max health and attack power.
+- This reward type is rolled with the existing "Strength" and "Health" reward types in the first two slots.
+
+### MYSTERY REWARDS:
+
+- The third Mystery Reward slot now has a chance to expose what the reward is, rather than being a mystery.
+
+### SHIELDS
+
+Added three shields from the original Tallowmere:
+
+- Darson's Shield
+- Ghoulhide Shield
+- Legacy Shield
+
+Shield health values have been increased.
+
+### POTIONS
+- Potions stocked by merchants now have quantities.
+- Potions no longer use the Buyback system; potions sold to the merchant are added to the merchant's Buy tab.
+- Healing values have been adjusted to be more generous.
+- Buff durations have been increased for most special potions.
+
+### ONLINE CO-OP
+**ENEMY AI:**
+
+- Enemies now sync their positions less often often during combat. This should make things feel smoother with less abrupt position changes.
+
+**DATA SYNCHRONIZATION:**
+
+- Improved handling of data syncing during room loading.
+- If a data issue is detected during room loading, a new synchronization event will occur automatically, where the game client will redownload the entire dungeon data from the server.
+
+**CHAT COMMANDS:**
+
+If you feel your dungeon is out-of-sync for some reason, you can now enter a chat command to redownload all dungeon data from the server.
+The following new chat commands perform the same sync event:
+* `/sync`
+* `/resync`
+
+
+### MERCHANT
+**CO-OP:**
+- Fixed an issue where items sold by a player could not be purchased by other players.
+
+**POTIONS:**
+- Fixed an issue where potions would not respect your chosen sort order.
+- Fixed many issues with potion transactions during Online Co-op.
+- Fixed the issue where selling a potion would let you buyback the potion multiple times.
+
+**WEAPON COMPARISON:**
+- Fixed an issue when browsing the Buy tab where weapons would show as "New" if merchant's weapon damage equalled player's equipped weapon damage.
+
+### OTHER CHANGES
+
+**AUDIO:**
+- Added sound effect when looting a potion from a treasure chest.
+- Added sound effect when throwing a key.
+- Reduced volume of waypoint flames and wall torches.
+
+**COUCH CO-OP:**
+- Collecting a heart now heals every player.
+- Collecting gold now gives gold to every player.
+- Improved weapon UI positioning.
+- Items sold to the merchant now appear in the Buyback tab for every player.
+- Fixed an issue where Demon Statue arrows could show incorrect colours.
+
+**ENEMIES:**
+- Enemies guarding kittens can no longer be hurt by Flails if the kitten's door is closed.
+- When a creature receives damage, the amount of vertical force applied has been reduced.
+- Fixed an issue where enemies would pause for too long after receiving damage. Previously, enemies would pause for `2 seconds`; now, enemies pause for `0.265 seconds`.
+
+**GOLD:**
+- Enemies now drop gold on a scaled amount.
+- The Gold Find attribute is now applied to each enemy's slain value, rather than applied to each individual coin or gem collected.
+
+**GRENADES:**
+- Bounciness is now decreased after colliding with a creature.
+- Reduced the amount of vertical force from explosions.
+
+**LOCAL HIGH SCORES:**
+- Local scores now record which Ruleset the score was using, but this has not yet been categorized. The UI for filtering local scores by Ruleset will be added in a future patch.
+
+**MULTISHOT BLESSING:**
+Now has a `50%` proc chance, down from `100%`.
+
+**MULTISHOT ITEM MODIFIER:**
+- Now rolls a chance to proc, rather than being a 100% chance.
+
+**TRAPS:**
+- Spike traps no longer spawn beside waypoints.
+
+**ROOM MODIFIER – SLOW PROJECTILES:**
+- Speed now affects player projectiles.
+
+**UI:**
+- Weapons, shields, and potions now show their Item Level beside their stars.
+- Saved games now show which Ruleset the dungeon is using.
+- Improved the Blessings tab.
+- Fixed a pagination issue with shields in the player's inventory tab.
+- Fixed an issue with the interaction label being too wide sometimes.
+
+**ZAERIES:**
+- Zaeries now bounce away after dealing damage to a creature.
+- When receiving deathly damage from a projectile, Zaeries now attempt to be knocked away from the creature that dealt the damage, rather than the projectile's center point.
+
+### GAME CONTROLLERS
+**INCONTROL:**
+- Updated InControl to v1.8.7.
+- Improved performance for InControl Native.
+- Improved support for 8BitDo game controllers.
+
+**WINDOWS:**
+- Fixed issues with PlayStation 5 triggers with Bluetooth and InControl Native.
+
+**macOS:**
+- Fixed issues with PlayStation 5 D-Pad mappings with Bluetooth and InControl Native.
+- Fixed a disconnection crash.
+
+
+### OTHER FIXES
+* Added fixes to help ensure creatures do not die prematurely during room loading.
+* Fixed an issue where keyboard number shortcuts would let you swap weapons while your shield was raised.
+* Fixed an issue where far-away souls could start flying to a player during room loading.
+* Fixed a bug where receiving a reward that increased max health did not heal the player immediately.
+* Fixed various errors with the Elemental Staff, Flail, and Scythe.
+* Added a potential fix for handling null healthbar render textures.
+
+
+---
+
 ## [Version 0.2.11](https://github.com/ChrisNZL/Tallowmere2/milestone/59) – 19 November, 2021
 
 ### ONLINE CO-OP FIXES
