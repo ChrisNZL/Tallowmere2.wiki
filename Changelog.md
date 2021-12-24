@@ -1,5 +1,28 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.0a](https://github.com/ChrisNZL/Tallowmere2/milestone/60) – 24 December, 2021
+
+### GAMEPLAY ADJUSTMENTS
+
+**GOLD FIND:**
+* **Bandit Trait:** Increased amount from 5 to 10.
+* **Core Attribute:** Increased cap from 50 to 60.
+* **Item Modifier:** Increased max amount from 10 to 15.
+* **King's Marrow:** Increased amount from 10 to 15.
+
+**LIGHTNING ORB & STORM CLOUD:**
+* Friendly lightning no longer causes friendly grenades to explode.
+
+**STORM CLOUD:**
+* Now casts lightning even if overlapping a block, as long as player has line of sight to an enemy.
+* Fixed an issue where lightning would inherit player's weapon element effects.
+
+**MERCHANT:**
+* Fixed an issue where the minimum possible item level was always 1, rather than increasing with the dungeon's progress.
+* Fixed an issue where Luck was not applied when rolling item levels.
+
+---
+
 ## [Version 0.3](https://github.com/ChrisNZL/Tallowmere2/milestone/30) – 19 December, 2021
 
 ### WELCOME TO RULESET 0.3
