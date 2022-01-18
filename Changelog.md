@@ -1,5 +1,53 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.1a](https://github.com/ChrisNZL/Tallowmere2/milestone/62) – 18 January, 2022
+
+_Thank you for continuing to submit bug reports and suggestions!_
+
+### FIXES & IMPROVEMENTS
+
+**BLOOD:**
+* Improved layer ordering for blood splats, chest items, and doors.
+
+![](https://www.tallowmere2.com/Images/2022-01/t2_blood_door_parenting2.gif)
+
+![](https://www.tallowmere2.com/Images/2022-01/t2_chests_blood.gif)
+
+**DAMAGE:**
+- Fixed issues with Elemental Spinner Traps, Flails, and Leaf Shield where position checks were not reset between room transitions. This caused improper collision sweeps during the first frame after a room became ready, causing creatures to receive damage incorrectly.
+
+**KEYS:**
+* White keys no longer warp inappropriately when dropped against a wall or door.
+* Improved interaction priorities when multiple keys are near each other while also near a door.
+* Fixed an issue where a key could respawn after loading a saved game with key being held then unlocking a door.
+
+**ONLINE CO-OP:**
+* Improved handling if a room transition occurs while using the Demon Statue, Magic Mirror, or Weapon Rack.
+* Fixed a sync issue where the "Auto-equip Loot" option would apply to non-local players.
+* Added checks to resync if a player reconnects just as a chest is being looted or a door is being opened.
+* Added sound effect when resyncing.
+
+**STEAM LEADERBOARDS:**
+- Removed pagination buttons for Nearby and Friends entries.
+
+**WEAPONS:**
+* Improved hit detection for Leaf Shield and Stun Bombs.
+* Fixed an issue where Bow rotation would not reset after drinking a potion or if their owner became incapacitated.
+* Fixed an issue where weapons could be held at a weird angle after resuming a saved game.
+* Fixed issues where weapons remained visible while shield was raised or while holding a key.
+
+**OTHER FIXES:**
+* Handled an error if an audio clip fails to load.
+* Handled an error when attacking.
+* Improved handling if the Discord module fails to initialise.
+* Fixed an error when equipping a melee weapon.
+* Fixed an error with game states.
+* Fixed an error with the Demon Statue.
+* Fixed an error with the menus.
+* Fixed errors with damage-dealing methods.
+
+---
+
 ## [Version 0.3.1](https://github.com/ChrisNZL/Tallowmere2/milestone/61) – 11 January, 2022
 
 ### RULESET 0.3.1
