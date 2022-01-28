@@ -1,5 +1,38 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.2](https://github.com/ChrisNZL/Tallowmere2/milestone/63) – 28 January, 2022
+
+### FIXES & IMPROVEMENTS
+
+**BOOMERANG:**
+- Fixed and improved many collision and positional checks.
+
+**BOOMERANG + MULTISHOT:**
+- Added a max distance check of 3.25 blocks when seeking an additional enemy. This prevents the boomerang from traversing across the screen too far undesirably.
+
+![Tallowmere 2 – Boomerang + Multishot](https://www.tallowmere2.com/Images/2022-01/t2_boomerang_multishot.gif)
+
+**ONLINE CO-OP:**
+- Increased debug logging, especially for room transitions – still investigating a rare error that can occur.
+- Added checks to ensure master NetIDs can't be created client-side when playing online.
+
+**ZAERIES:**
+- Improved collision detection with shields and walls.
+- Added minimum bounceback velocities when the buzzsaw collides with a creature, shield, or wall. Zaeries should bounce back more reliably now.
+
+![Tallowmere 2 – Zaerie shield-bouncing](https://www.tallowmere2.com/Images/2022-01/t2_zaerie_shield_bounce.gif)
+
+- Fixed an issue where saving a game with a death-spiralling Zaerie would have the Zaerie be alive when the saved game was loaded.
+
+**OTHER FIXES:**
+- Improved hit detection for projectiles and Flail balls.
+- Fixed an error in the menus when a category became empty.
+- Fixed an error when a Stun Bomb collided with an enemy on first frame.
+- Fixed an error with creature states.
+- Fixed sprite ordering issues with giblet body parts.
+
+---
+
 ## [Version 0.3.1a](https://github.com/ChrisNZL/Tallowmere2/milestone/62) – 18 January, 2022
 
 _Thank you for continuing to submit bug reports and suggestions!_
