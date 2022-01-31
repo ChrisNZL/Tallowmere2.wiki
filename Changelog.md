@@ -1,5 +1,25 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.2a](https://github.com/ChrisNZL/Tallowmere2/milestone/64) – 31 January, 2022
+
+### FIXES & IMPROVEMENTS
+
+**LEADERBOARDS & HIGH SCORES:**
+- Times for entries longer than 24 hours are now formatted correctly.
+
+**CREATURES:**
+- Added measures to ensure unique creature states can only exist on the state stack once.
+- Improved clean-up methods after drinking potions.
+
+**ONLINE CO-OP:**
+- Added measures to ensure multiple potions can't be consumed in quick succession.
+- Added measures to prevent creatures getting stuck in a soft-lock state with potions and keys.
+
+**GRAPHICS:**
+- Updated Unity Post Processing package from 3.1.1 to 3.2.0.
+
+---
+
 ## [Version 0.3.2](https://github.com/ChrisNZL/Tallowmere2/milestone/63) – 28 January, 2022
 
 ### FIXES & IMPROVEMENTS
