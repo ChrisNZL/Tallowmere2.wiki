@@ -1,5 +1,16 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.3](https://github.com/ChrisNZL/Tallowmere2/milestone/65) – 5 February, 2022
+
+**ONLINE CO-OP:**
+* Fixed an issue with saved games from previous sessions where enemies and objects could fail to spawn.
+* Improved data syncing when server vacuums an old room.
+
+**LIGHTNING BOLTS:**
+* Fixed an error where damage could be 0 if its casting creature had died.
+
+---
+
 ## [Version 0.3.2a](https://github.com/ChrisNZL/Tallowmere2/milestone/64) – 31 January, 2022
 
 ### FIXES & IMPROVEMENTS
