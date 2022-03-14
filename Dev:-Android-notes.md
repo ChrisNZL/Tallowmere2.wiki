@@ -237,3 +237,18 @@ To build the AAB file satisfactorily:
 - We tag the `MusicDatabase.unity` and `MainScene.unity` scene files as individual AssetBundles (Unity's Asset Bundle Browser package comes in handy here).
 
 Then, at runtime when the game is launched, a script within the LoadingScene uses [Google.Play.AssetDelivery.PlayAssetDelivery](https://developer.android.com/reference/unity/class/Google/Play/AssetDelivery/PlayAssetDelivery) methods to load the two scene AssetBundles from disk.
+
+---
+
+# Fixing Gradle issues
+
+Sometimes, Gradle has errors.
+
+To fix this without mucking around with any installations or editing any files:
+1. Unity > Edit > Preferences > External Tools
+2. Click and click again on each JDK, Android SDK, Android NDK, and Gradle checkbox.
+The act of toggling each checkbox resets something within Unity's settings.
+
+Afterwards, Gradle should function properly. Check by going Unity > Assets > External Dependency Manager > Android Resolver > Force Resolve.
+
+![unity_android_gradle_fix](https://user-images.githubusercontent.com/280814/158253906-90420890-0ea1-4452-9c20-88befaf63427.gif)
