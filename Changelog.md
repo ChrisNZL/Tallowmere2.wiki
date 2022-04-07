@@ -1,5 +1,13 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.4a](https://github.com/ChrisNZL/Tallowmere2/milestone/67) – 7 April, 2022
+
+### FIXES
+
+- Fixed a crash that could occur after blocking 150 successive hits with your shield.
+
+---
+
 ## [Version 0.3.4](https://github.com/ChrisNZL/Tallowmere2/milestone/66) – 31 March, 2022
 
 ### NEW
