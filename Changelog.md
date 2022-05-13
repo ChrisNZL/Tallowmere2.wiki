@@ -1,5 +1,66 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.5a](https://github.com/ChrisNZL/Tallowmere2/milestone/69) – 12 May, 2022
+
+### WEAPON INFO VISIBILITY
+Weapon info now has three visibility modes:
+1. Full info
+1. Basic info
+1. Icon only
+
+![](https://www.tallowmere2.com/Images/2022-05/weapon_info_english.gif)
+
+**NEW ACTION: TOGGLE WEAPON INFO**
+
+Allows you to change the visibility mode.
+
+- Default keyboard binding: <kbd>T</kbd>
+- Default gamepad binding: <kbd>L3</kbd> / <kbd>Left Stick Button</kbd>
+
+You can also click or tap your weapon info to change the visibility.
+
+**NEW ADVANCED OPTIONS: WEAPON INFO VISIBILITY**
+
+Weapon info can now be minimized automatically.
+
+For mobile devices, the options are enabled by default. For desktop, the options are disabled by default.
+
+Options include:
+
+* Enemy Checking (Left Side of Screen / Whole Screen)
+* Minimize When Attacking
+* Minimize When Jumping
+* Minimize When Using Shield
+* Minimized Mode (Icon Only / Basic Info)
+* Maximize After Combat
+
+The new options apply to single-player and online co-op games.
+
+Couch co-op games hide weapon info more aggressively, and info is often hidden rather than minimized. Still, the "Toggle Weapon Info" action lets you switch between full info and basic info.
+
+### OTHER FIXES & IMPROVEMENTS
+
+**GAMEPADS:**
+
+- When using the Weapon Selector, you can now press LB / Left Bumper / L1 or RB / Right Bumper / R1 to navigate your weapons.
+
+**TOUCHSCREEN:**
+
+- Added a Quick Swap button.
+
+![](https://www.tallowmere2.com/Images/2022-05/quick_swap_button.gif)
+
+**UI:**
+
+- Menu items with long titles now fade on the side, rather than being truncated with "...".
+- Prompts for "Skip cutscene?" have been made smaller.
+
+**OTHER:**
+
+- Fixed an error with the internal aim target system.
+
+---
+
 ## [Version 0.3.5](https://github.com/ChrisNZL/Tallowmere2/milestone/68) – 26 April, 2022
 
 ### FIXES & IMPROVEMENTS
