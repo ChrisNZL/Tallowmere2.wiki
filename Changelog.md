@@ -1,5 +1,23 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.5b](https://github.com/ChrisNZL/Tallowmere2/milestone/70) – 12 May, 2022
+
+### FIXES & IMPROVEMENTS
+
+**COUCH CO-OP:**
+
+- Fixed an issue where the Loadout tab would not work correctly.
+
+**TOUCHSCREEN:**
+
+- Improved tapping detection.
+
+**UI:**
+
+- Fixed an issue where Room Modifier text could be positioned incorrectly if UI scaling was greater than 100%.
+
+---
+
 ## [Version 0.3.5a](https://github.com/ChrisNZL/Tallowmere2/milestone/69) – 12 May, 2022
 
 ### WEAPON INFO VISIBILITY
