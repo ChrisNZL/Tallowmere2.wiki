@@ -1,5 +1,23 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.5c](https://github.com/ChrisNZL/Tallowmere2/milestone/71) – 15 May, 2022
+
+### FIXES & IMPROVEMENTS
+
+**MENUS:**
+
+- Pagination dots have been replaced with page numbers for clarity.
+
+**COUCH CO-OP:**
+
+- Fixed an error when trying to load a game with 3 or 4 players.
+
+**STEAM:**
+
+- Fixed a crash when trying to submit a leaderboard score but unable to communicate with Steam's servers.
+
+---
+
 ## [Version 0.3.5b](https://github.com/ChrisNZL/Tallowmere2/milestone/70) – 12 May, 2022
 
 ### FIXES & IMPROVEMENTS
