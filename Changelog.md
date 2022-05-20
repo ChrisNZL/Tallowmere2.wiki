@@ -1,5 +1,13 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.5d](https://github.com/ChrisNZL/Tallowmere2/milestone/72) – 17 May, 2022
+
+**STEAM:**
+
+- Further fixes to prevent crashes when attempting to submit a leaderboard score but unable to communicate with Steam's servers.
+
+---
+
 ## [Version 0.3.5c](https://github.com/ChrisNZL/Tallowmere2/milestone/71) – 15 May, 2022
 
 ### FIXES & IMPROVEMENTS
