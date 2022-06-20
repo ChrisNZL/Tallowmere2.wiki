@@ -1,5 +1,73 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.5f](https://github.com/ChrisNZL/Tallowmere2/milestone/74) – 19 June, 2022
+
+### GAME BANS
+
+Due to a small number of players cheating, a ban system has been added.
+
+For Steam, the Valve Anti-Cheat system (VAC) is now enabled.
+
+**EXAMPLES OF CHEATING INCLUDE:**
+
+- Manipulating saved games, souls, character levels, and memory values using an external application.
+
+- Submitting illegitimate leaderboard scores.
+
+**IF YOUR ACCOUNT RECEIVES A BAN:**
+
+- Information will be listed in your Account tab.
+
+- Your game will no longer submit scores to the leaderboards, and existing scores will be removed.
+
+- You will not be able to play online.
+
+### FIXES & IMPROVEMENTS
+
+**DOORS:**
+
+- You must now be facing a door to open the door.
+
+**ONLINE CO-OP:**
+
+- Added handling for unknown message IDs.
+
+- Improved handling for invalid object data.
+
+- Improved handling for malformed JSON strings.
+
+**MOBILE:**
+
+- Fixed an error in the Couch Co-op menus if user was not yet a Core Supporter.
+
+**TREASURE CHESTS:**
+
+- Fixed particle streaking issues during loading, especially for Elite Chests.
+
+**LOGGING:**
+
+Fixed a crash that could happen if "Verbose Stats & Achievements" was enabled.
+
+---
+
+## [Version 0.3.5e](https://github.com/ChrisNZL/Tallowmere2/milestone/73) – 23 May, 2022
+
+### FIXES & IMPROVEMENTS
+
+**MENUS:**
+
+- Recent changelogs now have tags for improved categorization.
+
+- Improved various sound effects.
+
+**TOUCHSCREEN:**
+
+- Fixed an issue where buttons would become transparent when an enemy became stunned.
+
+- Fixed issues with the Blessings tab.
+
+---
+
 ## [Version 0.3.5d](https://github.com/ChrisNZL/Tallowmere2/milestone/72) – 17 May, 2022
 
 **STEAM:**
