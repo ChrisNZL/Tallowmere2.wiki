@@ -252,3 +252,9 @@ The act of toggling each checkbox resets something within Unity's settings.
 Afterwards, Gradle should function properly. Check by going Unity > Assets > External Dependency Manager > Android Resolver > Force Resolve.
 
 ![unity_android_gradle_fix](https://user-images.githubusercontent.com/280814/158253906-90420890-0ea1-4452-9c20-88befaf63427.gif)
+
+---
+
+# Detecting Android TV
+
+Gist: [Platform_AndroidTV.cs](https://gist.github.com/ChrisNZL/bf4ef75a4922557bbef69efde26525f3)
