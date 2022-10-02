@@ -1,5 +1,40 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.6b](https://github.com/ChrisNZL/Tallowmere2/milestone/79) – 2 October, 2022
+
+### FIXES & IMPROVEMENTS
+
+**LOADOUT TAB:**
+* Fixed an issue where weapon slots would not appear.
+
+**iCLOUD:**
+* Addressed an issue where the game's Account file could become too large.
+* There is a known issue where saving to iCloud can fail if files exceed a certain size. This will be addressed further in an upcoming patch.
+
+**ENGINE:**
+* Updated Unity to 2021.3.10f1.
+
+---
+
+## [Version 0.3.6a](https://github.com/ChrisNZL/Tallowmere2/milestone/77) – 14 September, 2022
+
+### FIXES & IMPROVEMENTS
+
+**GAMEPLAY:**
+* Fixed an issue where the Stone of Diashan could appear multiple times in a room.
+
+**ONLINE CO-OP:**
+* Improved flow when loading a saved game that is already running on a server. The client now gracefully connects to the game automatically, rather than being disconnected.
+* Fixed an error that could cause servers to become unstable.
+* Repeated errors now cause the server to crash, rather than filling up the hard drive with ginormous log files.
+* Improved handling of errors and alerts if network connections fail.
+* itch.io: Fixed an issue of being unable to load saved games from a server.
+
+**STEAM:**
+* Improved clarity on Account tab if account was banned by VAC.
+
+---
+
 ## [Version 0.3.6](https://github.com/ChrisNZL/Tallowmere2/milestone/75) – 8 September, 2022
 
 ### THE INTEGRITY UPDATE
