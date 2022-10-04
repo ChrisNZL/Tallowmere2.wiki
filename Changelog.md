@@ -1,5 +1,18 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.6c](https://github.com/ChrisNZL/Tallowmere2/milestone/80) – 4 October, 2022
+
+### FIXES & IMPROVEMENTS (iOS & Android)
+
+**SCREEN RESOLUTIONS:**
+* Fixed an issue where the initial screen resolution could be set too small.
+* Fixed an issue where screen resolution options were not being populated correctly.
+
+**If text looks too large, please try choosing a higher resolution within:**
+* Options > Screen > Screen Resolution
+
+---
+
 ## [Version 0.3.6b](https://github.com/ChrisNZL/Tallowmere2/milestone/79) – 2 October, 2022
 
 ### FIXES & IMPROVEMENTS
