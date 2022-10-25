@@ -1,5 +1,43 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.7](https://github.com/ChrisNZL/Tallowmere2/milestone/81) – 23 October, 2022
+
+### FIXES & IMPROVEMENTS
+
+**CLOUD SYNC (IOS & GOOGLE PLAY):**
+- Fixed an issue where saved games, achievement progress, and account info was not syncing properly on startup. Files should now sync properly.
+- Added a "Cloud Sync" item on the Account tab, allowing you to manually synchronize your saved games and achievement progress.
+
+**ANDROID:**
+- Added support for the [Razer Kishi V2](https://www.razer.com/mobile-controllers/razer-kishi-v2-for-android) gamepad.
+- Added a "High Performance" advanced option. Enabled by default.
+- The "Post-processing" effects option is now disabled by default.
+
+**STEAM:**
+- Created a [EULA](https://store.steampowered.com/eula/655740_eula_0) regarding the Valve Anti-Cheat (VAC) system being utilized.
+- The Account tab now states the status of the Valve Anti-Cheat system.
+- Clarified in-game text if a user has a VAC ban, even if from a different game.
+
+**TOUCHSCREEN:**
+- Fixed an issue where unpausing the game would lower your shield.
+
+**CORE SUPPORTER PACK (IOS & GOOGLE PLAY):**
+* Improved handling if in-app purchases are disabled on the device.
+* Improved handling if the mobile store system failed to initialize.
+* Improved performance for receipt verification.
+* Fixed and handled various errors and crashes regarding the in-app purchase system.
+* Updated the Unity In App Purchasing package to 4.5.0.
+
+**MISCELLANEOUS:**
+* Added checks to the Inventory and Merchant menus to ensure items are refreshed properly.
+* Enabled Unity's "incremental garbage collection" setting to try and resolve stuttering issues.
+* Improved handling if the leaderboard overlay can't be opened due to an error.
+* Improved integrity of certain integers.
+* When using the main menu, corner info is now hidden if post-processing effects are disabled.
+* When using the Dev Bar, updated text to say "Dev mode enabled" rather than "Cheats enabled".
+
+---
+
 ## [Version 0.3.6c](https://github.com/ChrisNZL/Tallowmere2/milestone/80) – 4 October, 2022
 
 ### FIXES & IMPROVEMENTS (iOS & Android)
