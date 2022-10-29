@@ -1,5 +1,22 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.7a](https://github.com/ChrisNZL/Tallowmere2/milestone/82) – 29 October, 2022
+
+### FIXES & IMPROVEMENTS
+
+**LEADERBOARDS:**
+* Fixed an issue that could prevent scores from being uploaded to the leaderboard server.
+
+**ONLINE CO-OP:**
+* Added a flag for the new server in Ukraine.
+
+**MISCELLANEOUS:**
+* Fixed a memory error regarding character levels.
+* Fixed a startup error that could happen with Google Play.
+* Updated Unity In App Purchasing package to 4.5.1.
+
+---
+
 ## [Version 0.3.7](https://github.com/ChrisNZL/Tallowmere2/milestone/81) – 23 October, 2022
 
 ### FIXES & IMPROVEMENTS
