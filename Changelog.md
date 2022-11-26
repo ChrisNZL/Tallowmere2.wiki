@@ -1,6 +1,6 @@
 ⚠ **WARNING:** Potential spoilers below.
 
-## [Version 0.3.7g](https://github.com/ChrisNZL/Tallowmere2/milestone/85) – 26 November, 2022
+## [Version 0.3.7g](https://github.com/ChrisNZL/Tallowmere2/milestone/86) – 26 November, 2022
 
 **ENEMIES:**
 - Further fixes to address crashes after slaying an enemy.
