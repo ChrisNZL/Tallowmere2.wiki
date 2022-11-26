@@ -1,5 +1,22 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+## [Version 0.3.7g](https://github.com/ChrisNZL/Tallowmere2/milestone/85) – 26 November, 2022
+
+**ENEMIES:**
+- Further fixes to address crashes after slaying an enemy.
+
+---
+
+## [Version 0.3.7f](https://github.com/ChrisNZL/Tallowmere2/milestone/85) – 25 November, 2022
+
+**ZAERIES:**
+- Fixed a crash that could happen after slaying a Zaerie.
+
+**ANDROID:**
+- Target Android API level is now 32 (Android 12L).
+
+---
+
 ## [Version 0.3.7e](https://github.com/ChrisNZL/Tallowmere2/milestone/84) – 21 November, 2022
 
 **BLESSINGS (iOS & GOOGLE PLAY):**
