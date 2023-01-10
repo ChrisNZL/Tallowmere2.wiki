@@ -1,5 +1,13 @@
 ⚠ **WARNING:** Potential spoilers below.
 
+---
+
+For latest changelog revisions:
+- I will not be updating the GitHub Wiki pages with changelog info anymore.
+- Please visit [tallowmere2.com/changelog](https://tallowmere2.com/changelog), or browse the [closed milestones](https://github.com/ChrisNZL/Tallowmere2/milestones?state=closed).
+
+---
+
 ## [Version 0.3.7g](https://github.com/ChrisNZL/Tallowmere2/milestone/86) – 26 November, 2022
 
 **ENEMIES:**
